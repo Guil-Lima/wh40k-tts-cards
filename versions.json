@@ -1,4 +1,5 @@
 {
+"@rev": "fab47314",
 "adepta_sororitas/army_rules.png": "662c75c9x0.5",
 "adepta_sororitas/back.png": "ab06747fx0.5",
 "adepta_sororitas/det_army_of_faith.png": "cf6aefb0x0.5",
@@ -1098,5 +1099,5 @@
 "world_eaters/strats/possessed_slaughterband/_sheet.png": 0.75,
 "world_eaters/strats/vessels_of_wrath/_sheet.png": 0.75
 },
-"@lua": "e010974b"
+"@lua": "c40f65f9"
 }
