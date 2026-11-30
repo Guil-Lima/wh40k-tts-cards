@@ -1,6 +1,8 @@
---wh40k-autoupdate 62d8973a
+--wh40k-autoupdate 586ee1fc
 local R="https://raw.githubusercontent.com/Guil-Lima/wh40k-tts-cards/main/"
-local LV="62d8973a"
+local LV="586ee1fc"
+local A="https://api.github.com/repos/Guil-Lima/wh40k-tts-cards/contents/"
+local B="main"
 local function G(f)local o,v=pcall(f)if o then return v end end
 local function gv(n)return G(function()return Global.getVar(n)end)end
 local function sv(n,x)G(function()Global.setVar(n,x)end)end
@@ -19,15 +21,22 @@ return n end
 local function apply(V,L)if self==nil then return end
 local S=type(V["@scale"])=="table"and V["@scale"]or{}
 local d=G(function()return self.getData()end)
-if d and fix(d,V,S,L)>0 then d.GUID=nil self.destruct()spawnObjectData({data=d})end end
-local function fetch(u,k,cb)local x=gv(k)if x then return cb(x)end
+if d and fix(d,V,S,L)>0 then local nm=G(function()return self.getName()end)or""
+d.GUID=nil self.destruct()spawnObjectData({data=d})print("[WH40K] Updated: "..nm)end end
+local function fetch(u,k,want,cb)local x=gv(k)if x then return cb(x)end
 if gv(k.."_P")then Wait.condition(function()cb(gv(k))end,function()return gv(k)~=nil or not gv(k.."_P")end,30)return end
 sv(k.."_P",true)
-WebRequest.get(u,function(q)sv(k.."_P",false)
-if not q.is_error and type(q.text)=="string"and #q.text>0 then sv(k,q.text)cb(q.text)else cb(nil)end end)end
-function wh40kCheck()fetch(R.."versions.json","WH40K_VJ",function(t)
-local V=t and G(function()return JSON.decode(t)end)if type(V)~="table"then return end
-if type(V["@lua"])=="string"and V["@lua"]~=LV then fetch(R.."updater.lua","WH40K_LUA",function(L)
+local function ok(q)return type(q.text)=="string"and q.text:find(want)~=nil end
+local function done(x)sv(k.."_P",false)if x then sv(k,x)end cb(x)end
+local function raw()WebRequest.get(R..u,function(q)done(ok(q)and q.text or nil)end)end
+if A==""then return raw()end
+local f=G(function()WebRequest.custom(A..u.."?ref="..B,"GET",true,"",{Accept="application/vnd.github.raw"},
+function(q)if ok(q)then done(q.text)else raw()end end)return true end)
+if not f then raw()end end
+function wh40kCheck()fetch("versions.json","WH40K_VJ",'"@lua"',function(t)
+local V=t and G(function()return JSON.decode(t)end)
+if type(V)~="table"then if not gv("WH40K_ERR")then sv("WH40K_ERR",true)print("[WH40K] Could not check for card updates")end return end
+if type(V["@lua"])=="string"and V["@lua"]~=LV then fetch("updater.lua","WH40K_LUA","^%-%-wh40k%-autoupdate",function(L)
 if type(L)=="string"and L:find("^%-%-wh40k%-autoupdate")then apply(V,L)else apply(V)end end)
 else apply(V)end end)end
 function onLoad()Wait.frames(wh40kCheck,20)end
