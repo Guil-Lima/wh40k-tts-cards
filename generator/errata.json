@@ -305,7 +305,8 @@
 
 {"id": "necrons/reanimation-protocols", "faction": "necrons",
  "army_rule": "Reanimation Protocols",
- "set": {"text": "If your Army Faction is {NECRONS}, in your Command phase, each friendly unit with this ability that is on the battlefield activates its Reanimation Protocols:\n- When a unit's Reanimation Protocols activate, that unit heals D3 wounds."}},
+ "_note": "So o momento muda; o resto (e o Example) continua do Wahapedia.",
+ "replace": [["at the end of your Command phase, each friendly unit", "in your Command phase, each friendly unit"]]},
 
 {"id": "orks/grot-shields", "faction": "orks",
  "stratagem": "Grot Shields",

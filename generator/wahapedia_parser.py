@@ -145,6 +145,8 @@ def conv(node, bd: int = 0, tt: bool = False, kwtip: bool = False, link: bool = 
     if n in ("ul", "li", "i", "em", "p"):
         return f"<{n}>{kids()}</{n}>"
     if n == "div":
+        if "stratWrapper_CS" in c and node.select_one(".stratName_CS"):
+            return dice_row(node)
         if "redExample" in c:
             return f"<div class='example'>{kids()}</div>"
         if "frameBright" in c:
@@ -158,6 +160,23 @@ def conv(node, bd: int = 0, tt: bool = False, kwtip: bool = False, link: bool = 
     if n == "span" and "hi_custom" in c:
         return f"<b>{kids()}</b>"
     return kids()
+
+
+def dice_row(w: Tag) -> str:
+    """Linha de tabela de D6 do Wahapedia (ex.: Dread abilities dos Chaos Knights):
+    nome + numero do dado (classe cruD1..cruD6; 'N/A' = ALWAYS) + texto."""
+    nm = w.select_one(".stratName_CS")
+    dice = nm.select_one(".cruD6wrap")
+    num = ""
+    if dice:
+        m = re.search(r"cruD(\d)", " ".join(" ".join(classes(t)) for t in dice.find_all(True)))
+        num = m.group(1) if m else ("ALWAYS" if "N/A" in dice.get_text() else "")
+        dice.decompose()
+    name = htmllib.escape(nm.get_text(" ", strip=True), quote=False)
+    tx = w.select_one(".stratText_CS")
+    body = clean(conv(tx)) if tx else ""
+    badge = f"<span class='dd'>{num}</span>" if num else ""
+    return f"<div class='drow'><div class='dl'><div class='dn'>{name}</div>{body}</div>{badge}</div>"
 
 
 def weapon_table(t: Tag) -> str:
@@ -284,7 +303,9 @@ def walk(node):
         return
     if node.name == "a" and not node.get_text(strip=True):
         return
-    if node.name == "div" and (c & CONTAINER_DIV or not c) and node.find(["h3", "h4", "h2"]) or \
+    # qualquer caixa com titulo dentro e aberta (ex.: Corner16_in do Freeblades), senao o titulo some
+    # e o texto gruda na regra anterior
+    if node.name == "div" and node.find(["h3", "h4", "h2"]) or \
             node.name == "div" and node.select_one(".str11Wrap") or node.name in ("table", "tbody", "tr", "td"):
         for ch in node.children:
             yield from walk(ch)

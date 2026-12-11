@@ -235,7 +235,22 @@ p + p { margin-top: 0.75em; }
 """
 
 
+# linhas de tabela de D6 (ex.: Dread abilities). Fica fora do BASE_CSS para que mudar
+# este estilo so re-renderize as cartas que usam ele.
+DICE_CSS = """
+.drow { display: flex; align-items: center; gap: 12px; padding: 6px 4px; border-bottom: 1px solid #39404d; }
+.drow:first-child, .sp + .drow { margin-top: 4px; }
+.drow:last-child { border-bottom: none; }
+.drow .dl { flex: 1; }
+.drow .dn { color: #e3b25a; font-weight: 700; text-transform: uppercase; }
+.drow .dd { flex: none; min-width: 30px; text-align: center; border: 2px solid #d9a845; color: #f6e6bf; background: #2c2012;
+            border-radius: 6px; font-weight: 700; font-size: 17px; line-height: 1.25; padding: 1px 6px; }
+"""
+
+
 def page(body: str, width: int, extra_css: str = "", vars_: dict | None = None) -> str:
+    if "class='drow'" in body:
+        extra_css += DICE_CSS
     v = "".join(f"--{k}:{val};" for k, val in (vars_ or {}).items())
     return (f"<!DOCTYPE html><html><head><meta charset='utf-8'><style>{BASE_CSS}{extra_css}</style></head>"
             f"<body><div id='card' style='width:{width}px;{v}'>{body}</div></body></html>")
@@ -417,6 +432,10 @@ class Renderer:
         self._pw.stop()
 
 
+def file_sha(p: Path) -> str | None:
+    return hashlib.sha1(p.read_bytes()).hexdigest() if p.exists() else None
+
+
 def build_sheet(strat_pngs: list[Path], out: Path, cell=(500, 700)):
     n = len(strat_pngs)
     cols = min(n, 10)
@@ -473,6 +492,7 @@ class Build:
         self.kinds: dict[str, str] = {}     # caminho -> tipo (para versions/scale)
         self.r: Renderer | None = None
         self.rendered = 0
+        self.changed: set[str] = set()      # PNGs cujo conteudo mudou (so eles ganham versao nova)
         self.skipped = 0
         self.decks: dict[str, list] = {}    # faccao -> objetos para o TTS
         self.opath = repo / ".order.json"
@@ -491,7 +511,10 @@ class Build:
         if not self.force and self.manifest.get("cards/" + rel) == h and out.exists():
             self.skipped += 1
             return
+        before = file_sha(out)
         self.renderer().png(html, out)
+        if file_sha(out) != before:
+            self.changed.add(rel)
         self.manifest["cards/" + rel] = h
         self.rendered += 1
 
@@ -532,7 +555,10 @@ class Build:
                 sheet_rel = f"{sdir_rel}/_sheet.png"
                 sh = sha1("".join(hashes))
                 if self.force or self.manifest.get("cards/" + sheet_rel) != sh or not (self.repo / sheet_rel).exists():
+                    before = file_sha(self.repo / sheet_rel)
                     build_sheet(pngs, self.repo / sheet_rel)
+                    if file_sha(self.repo / sheet_rel) != before:
+                        self.changed.add(sheet_rel)
                     self.manifest["cards/" + sheet_rel] = sh
                 self.kinds[sheet_rel] = "sheet"
                 det_entry.update(sheet=sheet_rel, n=len(strats), names=[s["name"] for s in strats])
@@ -567,8 +593,11 @@ class Build:
         files = {k: v for k, v in old.items() if not k.startswith("@")}
         scale = dict(old.get("@scale", {}))
         for rel, kind in self.kinds.items():
-            h = self.manifest["cards/" + rel].split(":")[-1]
-            files[rel] = h[:8] + SUFFIX[kind]
+            # a versao so muda quando a imagem muda: re-render identico (ex.: CSS) nao
+            # faz o TTS baixar tudo de novo
+            if rel in self.changed or not str(files.get(rel, "")).endswith(SUFFIX[kind]):
+                h = self.manifest["cards/" + rel].split(":")[-1]
+                files[rel] = h[:8] + SUFFIX[kind]
             if kind in SCALE:
                 scale[rel] = SCALE[kind]
         upd = self.repo / "updater.lua"
