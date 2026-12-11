@@ -136,7 +136,8 @@ def plain(h) -> str:
 
 
 def contains(h: str, text: str) -> bool:
-    return _norm_needle(text) in plain(h)
+    # sem espacos: o Wahapedia as vezes cola palavras-chave (<kw>KILL</kw><kw>TEAM</kw>)
+    return _norm_needle(text).replace(" ", "") in plain(h).replace(" ", "")
 
 
 def _widen(h: str, s: int, e: int):
@@ -164,12 +165,14 @@ def _widen(h: str, s: int, e: int):
 
 def sub_text(h: str, old: str, new_html: str) -> tuple[str, int]:
     """Troca todas as ocorrencias do texto `old` (comparado sem tags/caixa/aspas) por `new_html`."""
-    needle = _norm_needle(old)
+    needle = _norm_needle(old).replace(" ", "")      # compara sem espacos (ver contains)
     if not needle:
         return h, 0
     n, start_at = 0, 0
     while True:
         text, idx = _plain_index(h)
+        keep = [i for i, c in enumerate(text) if c != " "]
+        text, idx = "".join(text[i] for i in keep), [idx[i] for i in keep]
         pos = text.find(needle, start_at)
         if pos < 0:
             break
@@ -178,7 +181,7 @@ def sub_text(h: str, old: str, new_html: str) -> tuple[str, int]:
             s, e = _widen(h, s, e)
         h = h[:s] + new_html + h[e:]
         n += 1
-        start_at = len(_plain_index(h[:s] + new_html)[0])
+        start_at = len(_plain_index(h[:s] + new_html)[0].replace(" ", ""))
     return (tidy(h) if n else h), n
 
 

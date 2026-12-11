@@ -181,6 +181,8 @@ def weapon_table(t: Tag) -> str:
 
 def clean(h: str) -> str:
     h = re.sub(r"</b>(\s*)<b>", r"\1", h)
+    # o Wahapedia cola palavras-chave vizinhas (ADEPTUS|ASTARTES -> "ADEPTUSASTARTES")
+    h = h.replace("</span><span class='kw'>", "</span> <span class='kw'>")
     h = re.sub(r"<div>\s*(<br>\s*)*</div>", "", h)
     h = re.sub(r"(<br>\s*){2,}", "<div class='sp'></div>", h)
     h = re.sub(r"<p>\s*</p>", "", h)
