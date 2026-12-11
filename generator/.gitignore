@@ -1,0 +1,6 @@
+# gerados a cada execucao
+cache/
+data/
+__pycache__/
+run.log
+Codex Vault.json

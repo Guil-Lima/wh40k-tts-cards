@@ -1,0 +1,367 @@
+{
+"_doc": "Erratas oficiais aplicadas por cima do Wahapedia (ver errata.py). Alvos: army_rule (+card), detachment + rule/enhancement/stratagem, primarch (+ability). Operacoes: set, replace [[antigo, novo]], remove [antigo], append, add, delete, todo. Texto novo: {KEYWORD}, **negrito**, _italico_, '- ' lista, linha em branco = paragrafo. Apague as entradas que o relatorio marcar como 'ja no waha'.",
+"source": "Warhammer 40,000 Update Log v1.7 - 2026-12-09",
+"errata": [
+
+{"id": "strategic-commander",
+ "faction": ["adepta_sororitas", "adeptus_mechanicus", "imperial_agents", "astra_militarum", "aeldari", "chaos_knights",
+             "death_guard", "drukhari", "emperors_children", "genestealer_cults", "grey_knights", "chaos_space_marines",
+             "imperial_knights", "leagues_of_votann", "chaos_daemons", "necrons", "tau_empire", "thousand_sons",
+             "tyranids", "world_eaters"],
+ "army_rule": "Strategic Commander", "add": true,
+ "set": {"text": "_Through experience, instinct or artifice, some leaders are capable of orchestrating exceptional strategic conquests._\n\nAt the start of the battle round, if a model with this ability is your {WARLORD}, gain 1CP."}},
+
+{"id": "adeptus-custodes/unleash-the-lions", "faction": "adeptus_custodes",
+ "detachment": "Lions of the Emperor", "stratagem": "Unleash the Lions",
+ "set": {"effect": "One model remains in your unit (that model must be a {CHARACTER} model if your unit is an attached unit), and the remaining models in your unit are split into separate new units, each containing one model. These units (including your original unit) each have a starting strength of 1. Any 'once per battle' abilities your original unit has already used cannot be used again by the new units.\n\nThe new units do not have any of the persisting effects of your original unit (e.g. if your unit was selected as an enemy Blade Champion's mark, only your original unit is that unit's mark). Models from your original unit that had lost any wounds do not regain any lost wounds, models with enhancements still have those enhancements, and if one of those models was your {WARLORD}, that model is still your {WARLORD}."}},
+
+{"id": "adeptus-mechanicus/stealth-optimisation", "faction": "adeptus_mechanicus",
+ "detachment": "Skitarii Hunter Cohort", "rule": "Stealth Optimisation",
+ "set": {"text": "In your opponent's Shooting phase, when an enemy unit is selected to shoot, friendly {SKITARII INFANTRY}/{SKITARII MOUNTED}/{IRONSTRIDER BALLISTARII} units more than 12\" from that enemy unit have Stealth until that unit has shot."}},
+
+{"id": "imperial-agents/assigned-agents", "faction": "imperial_agents",
+ "todo": "Assigned Agents: trocar o 1o paragrafo por 'If your Army Faction is Agents of the Imperium, then in the Select Detachment Rules step, you can select one or more of the available Detachments as normal.' (use replace com o texto atual)"},
+
+{"id": "astra-militarum/absolutist-principles", "faction": "astra_militarum",
+ "detachment": "Abhuman Auxiliaries", "rule": "Absolutist Principles",
+ "append": "Friendly {COMMISSAR}/{RATLINGS} units have the following ability:\n\n**Enemy Position Identified (Once per phase, per army):** In your Shooting phase, you can select one visible enemy unit within 18\" of this unit. Friendly {ASTRA MILITARUM} units' ranged attacks that target that enemy unit have [IGNORES COVER]."},
+
+{"id": "astra-militarum/fire-zone-purge", "faction": "astra_militarum",
+ "detachment": "Bridgehead Strike", "rule": "Fire Zone Purge",
+ "append": "Friendly {MILITARUM TEMPESTUS COMMAND SQUAD} units have the following ability:\n\n**Enemy Position Identified (Once per phase, per army):** In your Shooting phase, you can select one visible enemy unit within 18\" of this unit. Friendly {ASTRA MILITARUM} units' ranged attacks that target that enemy unit have [IGNORES COVER]."},
+
+{"id": "astra-militarum/drill-commander", "faction": "astra_militarum",
+ "detachment": "Combined Arms", "enhancement": "Drill Commander",
+ "set": {"legend": "{OFFICER} model only.", "text": "Add 1 to the number of Orders this {OFFICER} can issue and this {OFFICER} can issue Orders to:\n- {REGIMENT} units.\n- {SQUADRON} units.\n- {TITANIC} units."}},
+
+{"id": "astra-militarum/designated-targets", "faction": "astra_militarum",
+ "detachment": "Designation Force", "rule": "Designated Targets",
+ "set": {"text": "Friendly {SCOUT SENTINEL}/{ASTRA MILITARUM INFANTRY SMOKE} units have the following abilities:\n\n**Signal Flares:** In your Shooting phase, this unit can select one visible enemy unit within 24\". That enemy unit is designated:\n- While a unit is designated, that unit has +3\" detection range.\n\n**Enemy Position Identified (Once per phase, per army):** In your Shooting phase, you can select one visible enemy unit within 18\" of this unit. Friendly {ASTRA MILITARUM} units' ranged attacks that target that enemy unit have [IGNORES COVER]."}},
+
+{"id": "astra-militarum/master-of-camouflage", "faction": "astra_militarum",
+ "detachment": "Recon Element", "rule": "Masters of Camouflage",
+ "set": {"text": "In your opponent's Shooting phase, when an enemy unit is selected to shoot, friendly {ASTRA MILITARUM} units (excluding {TITANIC} units) more than 12\" from that enemy unit have Stealth until that unit has shot."}},
+
+{"id": "astra-militarum/voice-of-command", "faction": "astra_militarum",
+ "todo": "Voice of Command, 3o paragrafo: 'Until the start of your next Command phase, the unit you selected is affected by that Order. Unless otherwise stated, a unit can only be affected by one Order at a time (any Order subsequently issued to that unit replaces the current one). Orders cannot be issued to Battle-shocked units.' (use replace com o texto atual)"},
+
+{"id": "aeldari/star-engines", "faction": "aeldari",
+ "army_rule": "Battle Focus",
+ "_note": "Star Engines fica dentro do texto da Battle Focus. O log desfaz a errata antiga (Advance/[ASSAULT]) e volta ao Codex.",
+ "replace": [["When an eligible Vehicle unit from your army is selected to make an Advance move.",
+              "When an eligible {VEHICLE} unit from your army is selected to make a Normal move."],
+             ["Until the end of the turn, Ranged weapons equipped by this unit have the [ASSAULT] ability.",
+              "Until the end of the phase, add D6+1\" to the Move characteristic of models in that unit."]]},
+
+{"id": "aeldari/parting-the-veil", "faction": "aeldari",
+ "detachment": "Devoted of Ynnead", "stratagem": "Parting the Veil", "set": {"cp": "1CP"}},
+
+{"id": "aeldari/lethal-intent", "faction": "aeldari",
+ "todo": "Devoted of Ynnead > Strength from Death > Lethal Intent: 'At the end of your opponent's Shooting phase, if one or more YNNARI units from your army were destroyed this phase, select one YNNARI INFANTRY or YNNARI MOUNTED unit from your army that was within 6\" of your destroyed unit. That unit can make a normal move of up to 7\".' (use replace com o trecho atual)"},
+
+{"id": "chaos-knights/super-heavy-walker", "faction": "chaos_knights",
+ "army_rule": "Super-heavy Walker",
+ "set": {"text": "Each time a unit with this ability makes a normal, advance or fall-back move:\n- Models in that unit can move through enemy models (including {MONSTER}/{VEHICLE} models, but excluding {TITANIC} models) and can move horizontally through sections of terrain features that are 4\" or less in height.\n- Before moving that unit, you can select for all models in that unit to have the {MOBILE} keyword until that move ends. If you do, when that move ends, roll one D6: on a 1, that unit suffers D3 mortal wounds."}},
+
+{"id": "chaos-knights/harbingers-of-dread", "faction": "chaos_knights",
+ "army_rule": "Harbingers of Dread",
+ "_note": "As Dread abilities ficam dentro do texto desta regra no Wahapedia: so trocar o que o log mudou.",
+ "replace": [["the same Dread ability more than once.", "the same Dread ability more than once per battle."],
+             ["DESPAIR (AURA)", "DESPAIR"]]},
+
+{"id": "chaos-knights/annihilate-the-unworthy", "faction": "chaos_knights",
+ "detachment": "Bastions of Tyranny", "rule": "Annihilate the Unworthy",
+ "set": {"text": "Friendly {KNIGHT TYRANT} units' attacks that target a unit below starting strength have +1 to hit rolls."}},
+
+{"id": "chaos-knights/aspect-of-the-beast", "faction": "chaos_knights",
+ "detachment": "Helhunt Lance", "enhancement": "Aspect of the Beast",
+ "set": {"legend": "{CHAOS KNIGHTS} model only.", "text": "The bearer has the following ability:\n\n**Aspect of the Beast (Aura):** While a friendly {WAR DOG} unit is within 9\" of this unit, that unit's attacks can re-roll wound rolls of 1."}},
+
+{"id": "chaos-knights/flush-the-quarry", "faction": "chaos_knights",
+ "detachment": "Helhunt Lance", "stratagem": "Flush the Quarry",
+ "set": {"target": "One {TITANIC CHAOS KNIGHTS} unit from your army and up to three friendly {WAR DOG} units within 9\" of that {TITANIC CHAOS KNIGHTS} unit.",
+         "effect": "Your {WAR DOG} units have {MOBILE}."}},
+
+{"id": "chaos-knights/masters-of-the-pack", "faction": "chaos_knights",
+ "detachment": "Helhunt Lance", "rule": "Masters of the Pack",
+ "set": {"text": "If a {TITANIC CHAOS KNIGHTS} unit from your army has an Aura ability that affects friendly {WAR DOG} units, while one or more friendly {WAR DOG} models are within range of that {TITANIC CHAOS KNIGHTS} unit's Aura ability, that {TITANIC CHAOS KNIGHTS} unit is affected by that Aura ability as well.\n\n_Example: One or more friendly WAR DOG models are within 9\" of a KNIGHT DESECRATOR when it is selected to shoot. As a result, the KNIGHT DESECRATOR Taskmaster ability also affects itself, even though it does not have the WAR DOG keyword, so each time that KNIGHT DESECRATOR makes a ranged attack, Hit rolls of 1 are re-rolled._"}},
+
+{"id": "chaos-knights/merciless-fusillade", "faction": "chaos_knights",
+ "detachment": "Helhunt Lance", "stratagem": "Merciless Fusillade",
+ "set": {"effect": "Select one enemy unit that is an eligible target for each of those {CHAOS KNIGHTS} units. Until the end of the phase, each time one of those {CHAOS KNIGHTS} units is selected to shoot or fight, attacks that target that enemy unit have [SUSTAINED HITS 1]."}},
+
+{"id": "chaos-knights/marked-prey", "faction": "chaos_knights",
+ "detachment": "Houndpack Lance", "rule": "Marked Prey",
+ "set": {"text": "In your Command phase, select up to one enemy unit. That enemy unit is marked prey until the end of the turn:\n- When a friendly {WAR DOGS} unit is selected to attack, that unit's attacks that target a marked prey unit have [LETHAL HITS] or [SUSTAINED HITS 1].\n\n**Keywords:** While using the Houndpack Lance Detachment, the following rules apply:\n- Your army must include three or more {WAR DOG} units.\n- {WAR DOG} units from your army have the {BATTLELINE} keyword.\n- When mustering your army, select three {WAR DOG} units from your army. Until the end of the battle, those units have the {CHARACTER} keyword and the Strategic Commander army rule.\n\n_Designer's Note: This means that the selected units can be given Enhancements and one of them can be selected as your WARLORD._"}},
+
+{"id": "chaos-knights/scenting-fear", "faction": "chaos_knights",
+ "detachment": "Hunting Warpack", "rule": "Scenting Fear",
+ "set": {"text": "Friendly {WAR DOG} units have the following ability:\n\n**Scenting Fear:** In your Shooting phase, you can select one visible enemy unit within 24\" of this unit. That unit is scented:\n- While a unit is scented, that unit has +3\" detection range."}},
+
+{"id": "chaos-knights/claimed-for-the-dark-gods", "faction": "chaos_knights",
+ "detachment": "Lords of Dread", "stratagem": "Claimed for the Dark Gods",
+ "set": {"when": "End of your Movement phase."}},
+
+{"id": "chaos-knights/malevolent-heraldry", "faction": "chaos_knights",
+ "detachment": "Traitoris Lance", "enhancement": "Malevolent Heraldry",
+ "set": {"legend": "{CHAOS KNIGHTS} model only.", "text": "While an enemy unit is within 9\" of this unit, that enemy unit has -1 Ld."}},
+
+{"id": "chaos-knights/paragons-of-terror", "faction": "chaos_knights",
+ "detachment": "Traitoris Lance", "rule": "Paragons of Terror",
+ "set": {"text": "Instead of selecting Dread abilities as part of the Harbingers of Dread army rule, at the start of the first battle round, all Dread abilities are active for your army."}},
+
+{"id": "space-marines/methodical-brutality", "faction": "space_marines",
+ "detachment": "Medusa's Wrath", "stratagem": "Methodical Brutality",
+ "was": "VEHICLE unit, have +1 to wound rolls",
+ "set": {"fields": {
+   "when": "Your Shooting phase or the Fight phase when a friendly {ADEPTUS ASTARTES} unit is selected to attack.",
+   "target": "That {ADEPTUS ASTARTES} unit.",
+   "effect": "Your unit's attacks have [SUSTAINED HITS 1]."}}},
+
+{"id": "space-marines/iron-hands-restriction", "faction": "space_marines",
+ "detachment": "Medusa's Wrath", "rule": "*",
+ "append": "**Restrictions:** Your army can include Iron Hands units, but it cannot include any {ADEPTUS ASTARTES} units drawn from any other Chapter."},
+
+{"id": "space-marines/ultramarines-restriction", "faction": "space_marines",
+ "detachment": "Blade of Ultramar", "rule": "*",
+ "append": "**Restrictions:** Your army can include Ultramarines units, but it cannot include any {ADEPTUS ASTARTES} units drawn from any other Chapter."},
+
+{"id": "space-marines/shadow-tactics", "faction": "space_marines",
+ "detachment": "Shadowmark Talon", "rule": "Shadow Tactics",
+ "set": {"text": "In your opponent's Shooting phase, when an enemy unit is selected to shoot, friendly {ADEPTUS ASTARTES} units more than 12\" from that enemy unit have Stealth until that unit has shot.\n\nFriendly {PHOBOS}/{SCOUT SQUAD} units have -3\" detection range.\n\nFriendly {AETHON SHAAN} units have the following ability:\n\n**Unparalleled Tactician (Once per battle round, per army):** When you use the Into Darkness stratagem, that use is -1CP.\n\n**Restrictions:** Your army can include {RAVEN GUARD} units, but it cannot include any {ADEPTUS ASTARTES} units drawn from any other Chapter."}},
+
+{"id": "space-marines/space-wolves-restriction", "faction": "space_marines",
+ "todo": "Space Wolves: o log adiciona 'Restrictions: Your army can include Space Wolves units, but it cannot include any Adeptus Astartes units drawn from any other Chapter.' sem dizer em quais detachments (Champions of Fenris / Saga of the Beastslayer / Saga of the Great Wolf?). Confirme e troque por entradas com append."},
+
+{"id": "space-marines/wolf-touched", "faction": "space_marines",
+ "enhancement": "Wolf-touched",
+ "set": {"legend": "{ADEPTUS ASTARTES INFANTRY} model only.", "text": "This model has:\n- Wulfen.\n- +2\" M."}},
+
+{"id": "space-marines/angelic-inheritors-keyword", "faction": "space_marines",
+ "detachment": "Angelic Inheritors", "rule": "*",
+ "replace": [["Blood Angels", "Adeptus Astartes"]]},
+
+{"id": "space-marines/lion-adeptus-astartes", "faction": "space_marines",
+ "primarch": "Lion El'Jonson", "ability": "*",
+ "replace": [["Dark Angels unit", "Adeptus Astartes unit"]]},
+
+{"id": "space-marines/lion-the-watchers", "faction": "space_marines",
+ "todo": "Lion El'Jonson: 'The Watchers' foi removida. Se for a 'No Hiding from the Watchers' do card, troque por {primarch, ability, delete: true}."},
+
+{"id": "space-marines/the-deathwing", "faction": "space_marines",
+ "todo": "The Deathwing (Dark Angels), 1o bullet: 'Terminator units (excluding Deathwatch Terminator Squad)'."},
+
+{"id": "space-marines/deathwatch-allies", "faction": "space_marines",
+ "todo": "Deathwatch Support > Mission Tactics > Deathwatch Allies: 'You can include up to one DEATHWATCH KILL TEAM unit and up to one DEATHWATCH CHARACTER unit in your army, even though they do not have the same Chapter faction keyword as other units in your army. When mustering your army, unless otherwise stated, you cannot select a DEATHWATCH model to be your WARLORD. In addition DEATHWATCH units can only contain enhancements taken from this detachment. This is an exception to the Space Marine Chapters army rule, as well as to the specific Chapter restrictions listed in detachments.'"},
+
+{"id": "death-guard/shambling-wall", "faction": "death_guard",
+ "stratagem": "Shambling Wall",
+ "set": {"effect": "When an enemy unit is making attacks, at the end of the Wound Rolls step, if those attacks target that {DEATH GUARD} unit and if your {POXWALKERS} unit is visible to the attacking unit, your opponent does the following:\n- Select one wound.\n- End the attack sequence for that wound.\n- A number of models in your {POXWALKERS} unit equal to that attack's D are destroyed.\n\nYour opponent repeats these steps until there are no wounds to resolve, or until your {POXWALKERS} unit is destroyed (whichever happens first). When your {POXWALKERS} unit is destroyed, the attack sequence continues for any remaining attacks."}},
+
+{"id": "death-guard/unholy-resilience", "faction": "death_guard",
+ "todo": "Unholy Resilience, se aparecer em algum card: '(Once per battle, per unit) When a friendly model with this ability is destroyed, roll one D6 at the end of the phase. On a 2+, set that model back up on the battlefield, as close as possible to where it was destroyed, unengaged, with 3 wounds remaining.'"},
+
+{"id": "drukhari/double-cross", "faction": "drukhari",
+ "stratagem": "Double-cross",
+ "set": {"effect": "When an enemy unit is making attacks, at the end of the Wound Rolls step, if those attacks target that {KABAL} or {BLADES FOR HIRE} unit and if your {DRUKHARI} unit is engaged with the attacking unit, your opponent does the following:\n- Select one wound.\n- End the attack sequence for that wound.\n- Your {DRUKHARI} unit suffers a number of mortal wounds equal to that attack's D.\n\nYour opponent repeats these steps until there are no wounds to resolve, or until your {DRUKHARI} unit is destroyed (whichever happens first). When your {DRUKHARI} unit is destroyed, the attack sequence continues for any remaining attacks."}},
+
+{"id": "drukhari/archdisruptor-darts", "faction": "drukhari",
+ "detachment": "Exhibition of Slaughter", "stratagem": "Acrobatic Display",
+ "set": {"name": "Archdisruptor Darts", "cp": "1CP", "fields": {
+   "when": "Your Charge phase, when a friendly {WYCH CULT} unit ends a charge move.",
+   "target": "That {WYCH CULT} unit.",
+   "effect": "Select one enemy {MONSTER}/{VEHICLE} unit engaged with your unit and roll six D6:\n- For each 4+, that enemy unit suffers 1 mortal wound."}}},
+
+{"id": "drukhari/exacting-cruelty", "faction": "drukhari",
+ "detachment": "Exhibition of Slaughter", "rule": "Exacting Cruelty",
+ "set": {"text": "Friendly {WYCH CULT} units' melee attacks have [LETHAL HITS: non-MONSTER/VEHICLE].\n\nIf a friendly {WYCH CULT} unit made a charge move this turn, that unit's melee attacks have +1 S."}},
+
+{"id": "drukhari/prelude-performer", "faction": "drukhari",
+ "detachment": "Exhibition of Slaughter", "enhancement": "Periapt of Torments",
+ "set": {"name": "Prelude Performer", "legend": "{SUCCUBUS} model only.", "text": "This unit has Scouts 8\"."}},
+
+{"id": "drukhari/contracted-harvest", "faction": "drukhari",
+ "detachment": "Kabalite Agonysts", "rule": "Contracted Harvest",
+ "set": {"text": "Friendly {BLADES FOR HIRE}/{KABAL} units' ranged attacks have [SUSTAINED HITS 1: non-MONSTER/VEHICLE].\n\nIf a friendly {BLADES FOR HIRE}/{KABAL} unit made a charge move this turn, that unit's melee attacks have +1 S."}},
+
+{"id": "drukhari/gaining-pain-tokens", "faction": "drukhari",
+ "todo": "Power From Pain > Gaining Pain Tokens: 'If your Army Faction is DRUKHARI, you gain Pain tokens as follows: 2 Pain tokens at the start of the battle; 1 Pain token at the start of your Command phase; 1 Pain token each time an enemy unit is destroyed; 1 Pain token each time an enemy unit fails a Battle-shock test.'"},
+
+{"id": "drukhari/labyrinthine-cunning", "faction": "drukhari",
+ "detachment": "Realspace Raiders", "enhancement": "Labyrinthine Cunning",
+ "set": {"legend": "{ARCHON} model only.", "text": "This unit's ranged attacks have [ASSAULT].\n\nWhen this unit is selected to make an advance/fall-back move, that advance/fall-back move does not prevent this unit from being:\n- Eligible to shoot.\n- Eligible to declare a charge.\n- Eligible to start an action."}},
+
+{"id": "drukhari/darkest-artifice", "faction": "drukhari",
+ "detachment": "Tools of Torment", "rule": "Darkest Artifice",
+ "set": {"text": "Friendly {CRONOS}/{TALOS} units have +2 T.\n\nIf a friendly {HAEMONCULUS COVENS} unit made a charge move this turn, that unit's melee attacks have +1 S."}},
+
+{"id": "drukhari/sacrificial-sloughskin", "faction": "drukhari",
+ "detachment": "Tools of Torment", "stratagem": "Salting the Wound",
+ "set": {"name": "Sacrificial Sloughskin", "cp": "1CP", "fields": {
+   "when": "Your opponent's Shooting phase or the Fight phase, when an enemy unit targets a friendly {HAEMONCULUS COVENS} unit.",
+   "target": "That {HAEMONCULUS COVENS} unit.",
+   "effect": "Attacks that target your unit have -1 AP until that enemy unit has attacked."}}},
+
+{"id": "drukhari/urgent-metamorphosis", "faction": "drukhari",
+ "detachment": "Tools of Torment", "stratagem": "Urgent Metamorphosis",
+ "set": {"effect": "That move does not prevent your unit from being eligible to shoot and eligible to declare a charge."}},
+
+{"id": "genestealer-cults/hypermorphic-fury", "faction": "genestealer_cults",
+ "detachment": "Biosanctic Broodsurge", "rule": "Hypermorphic Fury",
+ "set": {"text": "Add 1 to Charge rolls made for Aberrants, Biophagus and Purestrain Genestealers units from your army. In addition, each time such a unit is selected to fight, if it made a Charge move this turn, until the end of the phase, that unit's melee attacks have [SUSTAINED HITS 1]."}},
+
+{"id": "genestealer-cults/cult-ambush", "faction": "genestealer_cults",
+ "todo": "Cult Ambush: atualizar a tabela de Resurgence Points (Aberrants 5=3/10=6; Acolytes/Metamorphs 5=2/10=3; Atalan Jackals 5=2/9=5/10=5; Neophytes 10=2/20=5; Purestrains 5=2/10=5) e o trecho 'Units in Cult Ambush' (pode ser usado no 1o turno; nao e destruido no fim do 3o round; nao pode Rapid Ingress)."},
+
+{"id": "genestealer-cults/primed-and-readied", "faction": "genestealer_cults",
+ "detachment": "Host of Ascension", "stratagem": "Primed and Readied",
+ "set": {"cp": "1CP", "fields": {
+   "when": "Your Shooting phase or the Fight phase, when a friendly {GENESTEALER CULTS} unit is selected to attack.",
+   "target": "That {GENESTEALER CULTS} unit.",
+   "effect": "Your unit's attacks have +1 S."}}},
+
+{"id": "genestealer-cults/close-range-shoot-out", "faction": "genestealer_cults",
+ "detachment": "Outlander Claw", "stratagem": "Close-range Shoot-out",
+ "set": {"fields": {
+   "when": "Your Shooting phase, when a friendly {GENESTEALER CULTS MOUNTED}/{VEHICLE} unit is selected to shoot.",
+   "target": "That {GENESTEALER CULTS MOUNTED}/{VEHICLE} unit.",
+   "effect": "Your unit's ranged attacks that target an enemy unit within 18\" have:\n- [LETHAL HITS].\n- [SUSTAINED HITS 1]."}}},
+
+{"id": "genestealer-cults/talons-of-the-sire", "faction": "genestealer_cults",
+ "detachment": "Purestrain Broodswarm", "enhancement": "Talons of the Sire",
+ "set": {"legend": "{PATRIARCH} model only.", "text": "This unit's attacks can:\n- Re-roll hit rolls of 1.\n- Re-roll wound rolls of 1."}},
+
+{"id": "chaos-space-marines/scrambled-coordinates", "faction": "chaos_space_marines",
+ "detachment": "Deceptors", "stratagem": "Scrambled Coordinates",
+ "set": {"when": "Start of your opponent's Movement phase."}},
+
+{"id": "chaos-space-marines/soul-link", "faction": "chaos_space_marines",
+ "detachment": "Deceptors", "enhancement": "Soul Link",
+ "set": {"legend": "{HERETIC ASTARTES INFANTRY} model only.", "text": "(Once per battle, per army) At the start of the first battle round, you can use this ability. If you do, select one other friendly {HERETIC ASTARTES CHARACTER} model: that model is soul-linked until the end of the battle. When this model is destroyed, if a friendly soul-linked model is on the battlefield, at the end of the phase, set this model back up on the battlefield as close as possible to where it was destroyed, unengaged, with 3 wounds remaining, and that friendly model is no longer soul-linked."}},
+
+{"id": "chaos-space-marines/siegecraft", "faction": "chaos_space_marines",
+ "detachment": "Fellhammer Siege-Host", "stratagem": "Siegecraft",
+ "set": {"effect": "Until the end of the phase, each time an enemy unit selects your unit as a target of a charge, subtract 1 from the Charge roll (this is not cumulative with any other negative modifiers to that Charge roll)."}},
+
+{"id": "imperial-knights/super-heavy-walker", "faction": "imperial_knights",
+ "army_rule": "Super-heavy Walker",
+ "set": {"text": "Each time a unit with this ability makes a normal, advance or fall-back move:\n- Models in that unit can move through enemy models (including {MONSTER}/{VEHICLE} models, but excluding {TITANIC} models) and can move horizontally through sections of terrain features that are 4\" or less in height.\n- Before moving that unit, you can select for all models in that unit to have the {MOBILE} keyword until that move ends. If you do, when that move ends, roll one D6: on a 1, that unit suffers D3 mortal wounds."}},
+
+{"id": "imperial-knights/code-chivalric", "faction": "imperial_knights",
+ "todo": "Code Chivalric, 4o paragrafo: 'The first time your selected Deed is completed your Oath is fulfilled and, until the end of the battle, your army becomes Honoured and you gain 1CP, or 2CP if you randomly selected your Deed and/or Quality (CP gained in this way are an exemption to the Core Rules that limit the maximum number of CP you can gain per battle round to 1).'"},
+
+{"id": "leagues-of-votann/first-concern", "faction": "leagues_of_votann",
+ "detachment": "Hearthfyre Arsenal", "stratagem": "First Concern",
+ "set": {"fields": {
+   "when": "Your Shooting phase, when a friendly {BRÔKHYR}/{IRONKIN STEELJACKS} unit has shot.",
+   "target": "That {BRÔKHYR}/{IRONKIN STEELJACKS} unit.",
+   "effect": "- If your unit is unengaged, your unit can make a normal move of up to 5\", and must end that move within range of an objective.\n- Your unit is not eligible to declare a charge or embark within a {TRANSPORT} until the end of the turn."}}},
+
+{"id": "leagues-of-votann/graviton-vault", "faction": "leagues_of_votann",
+ "detachment": "Hearthfyre Arsenal", "enhancement": "Graviton Vault",
+ "set": {"legend": "{LEAGUES OF VOTANN} model only.", "text": "In any phase, when this unit has attacked, you can select one enemy unit hit by those attacks. That enemy unit is suppressed until the start of your next Command phase:\n- While a unit is suppressed, that unit has -1 to hit rolls."}},
+
+{"id": "leagues-of-votann/mantle-of-elders", "faction": "leagues_of_votann",
+ "detachment": "Hearthfyre Arsenal", "enhancement": "Mantle of Elders",
+ "set": {"legend": "{IRON-MASTER}/{MEMNYR STRATEGIST} model only.", "text": "This unit's ranged attacks have [IGNORES COVER]."}},
+
+{"id": "leagues-of-votann/optimal-application", "faction": "leagues_of_votann",
+ "detachment": "Hearthfyre Arsenal", "rule": "Optimal Application",
+ "set": {"text": "At the end of your Command phase, you gain 1YP for each objective marker you control that is not within your deployment zone.\n\nFriendly {BRÔKHYR}/{IRONKIN STEELJACKS}/{ARKANYST EVALUATOR} units' attacks can re-roll hit rolls of 1.\n\nIn your Shooting phase, when a friendly {LEAGUES OF VOTANN} unit is selected to shoot, you can spend 1YP. If you do, that unit's attacks can re-roll hit rolls of 1."}},
+
+{"id": "leagues-of-votann/unwavering-accuracy", "faction": "leagues_of_votann",
+ "detachment": "Hearthfyre Arsenal", "stratagem": "Unwavering Accuracy",
+ "set": {"cp": "1CP", "fields": {
+   "when": "Your Shooting phase, when a friendly {BRÔKHYR}/{IRONKIN STEELJACKS} unit is selected to shoot.",
+   "target": "That {BRÔKHYR}/{IRONKIN STEELJACKS} unit.",
+   "effect": "Your unit's attacks can ignore modifiers to:\n- BS.\n- Hit rolls.\n- If you spend 1YP, wound rolls."}}},
+
+{"id": "leagues-of-votann/assailed-from-every-angle", "faction": "leagues_of_votann",
+ "detachment": "Persecution Prospect", "rule": "Assailed from Every Angle",
+ "set": {"text": "Friendly {HERNKYN} units have the following ability:\n\n**Guerrilla Adepts:** In your Shooting phase, when this unit has shot, select one enemy unit hit by those attacks. That enemy unit is assailed:\n- Friendly {LEAGUES OF VOTANN} units' ranged attacks that target an assailed enemy unit have [IGNORES COVER]."}},
+
+{"id": "leagues-of-votann/surgical-saboteur", "faction": "leagues_of_votann",
+ "detachment": "Persecution Prospect", "enhancement": "Surgical Saboteur",
+ "set": {"legend": "{LEAGUES OF VOTANN} model only.", "text": "In your Shooting phase, after the bearer's unit has shot, select one enemy unit hit by those attacks. That enemy unit is assailed."}},
+
+{"id": "leagues-of-votann/writ-of-acquisition", "faction": "leagues_of_votann",
+ "detachment": "Persecution Prospect", "enhancement": "Writ of Acquisition",
+ "set": {"legend": "{LEAGUES OF VOTANN} model only.", "text": "While your army is in Hostile Acquisition, this unit's ranged attacks have [ASSAULT]."}},
+
+{"id": "leagues-of-votann/dispersed-formation", "faction": "leagues_of_votann",
+ "detachment": "Persecution Prospect", "stratagem": "Dispersed Formation",
+ "set": {"fields": {
+   "when": "Your Shooting phase, when a friendly {LEAGUES OF VOTANN} unit has shot.",
+   "target": "That {LEAGUES OF VOTANN} unit.",
+   "effect": "Those attacks do not prevent your unit from being eligible to start an action."}}},
+
+{"id": "chaos-daemons/penumbral-puppetry", "faction": "chaos_daemons",
+ "todo": "Shadow Legion > First Prince of Chaos > Penumbral Puppetry: 'SHADOW LEGION TZEENTCH units only. In your opponent's Shooting phase, when an enemy unit is selected to shoot, friendly SHADOW LEGION TZEENTCH units more than 12\" from that enemy unit have Stealth until that unit has shot. Melee attacks that target this unit have -1 to hit rolls.'"},
+
+{"id": "necrons/annihilation-protocol", "faction": "necrons",
+ "detachment": "Annihilation Legion", "rule": "Annihilation Protocol",
+ "append": "Friendly {NEKROSOR AMMENTAR} models have Strategic Commander."},
+
+{"id": "necrons/cold-fervour", "faction": "necrons",
+ "detachment": "Cursed Legion", "rule": "Cold Fervour",
+ "append": "Friendly {NEKROSOR AMMENTAR} models have Strategic Commander."},
+
+{"id": "necrons/reanimation-protocols", "faction": "necrons",
+ "army_rule": "Reanimation Protocols",
+ "set": {"text": "If your Army Faction is {NECRONS}, in your Command phase, each friendly unit with this ability that is on the battlefield activates its Reanimation Protocols:\n- When a unit's Reanimation Protocols activate, that unit heals D3 wounds."}},
+
+{"id": "orks/grot-shields", "faction": "orks",
+ "stratagem": "Grot Shields",
+ "set": {"effect": "When an enemy unit is making attacks, at the end of the Hit Rolls step, if those attacks target that {ORKS INFANTRY} unit, your opponent does the following:\n- Select one hit.\n- End the attack sequence for that hit.\n- Your {GRETCHIN} unit suffers one mortal wound.\n\nYour opponent repeats these steps until there are no hits to resolve, or until your {GRETCHIN} unit is destroyed (whichever happens first). When your {GRETCHIN} unit is destroyed, the attack sequence continues for any remaining hits."}},
+
+{"id": "orks/grab-it", "faction": "orks",
+ "detachment": "Wreckas", "stratagem": "Grab It",
+ "set": {"effect": "- Your unit can make a normal move of up to 6\", and must end that move within range of an objective.\n- Your unit is not eligible to declare a charge or embark within a {TRANSPORT} until the end of the turn."}},
+
+{"id": "tau-empire/alien-expertise", "faction": "tau_empire",
+ "detachment": "Auxiliary Cadre", "stratagem": "Alien Expertise",
+ "set": {"when": "Your Movement phase, when a friendly {KROOT}/{VESPID STINGWINGS} unit ends an advance move."}},
+
+{"id": "tau-empire/experimental-modifications", "faction": "tau_empire",
+ "detachment": "Auxiliary Cadre", "stratagem": "Experimental Modifications",
+ "set": {"effect": "Your unit's attacks have +1 AP and S."}},
+
+{"id": "tau-empire/integrated-command-structure", "faction": "tau_empire",
+ "detachment": "Auxiliary Cadre", "rule": "Integrated Command Structure",
+ "set": {"text": "Friendly {KROOT}/{VESPID STINGWINGS} units have the following ability:\n\n**Harnessed Alien Instincts:** In your Shooting phase, this unit can select one visible enemy unit within 24\". That enemy unit is prey-marked:\n- While a unit is prey-marked, that unit has +3\" detection range.\n\nFriendly {GHOSTKEEL BATTLESUIT}/{PATHFINDER TEAM}/{STEALTH BATTLESUITS} units have the following ability:\n\n**Localised Stealth Projectors (Aura):** When a friendly {KROOT}/{VESPID STINGWINGS} unit within 9\" of this unit has shot, those attacks do not prevent that unit from being hidden.\n\nThis detachment has the {AUXILIARIES} tag and cannot be taken with another {AUXILIARIES} detachment."}},
+
+{"id": "tau-empire/photon-grenades", "faction": "tau_empire",
+ "detachment": "Kauyon", "stratagem": "Photon Grenades",
+ "set": {"effect": "That enemy unit must immediately take a Battle-shock test, and until the end of the phase, subtract 1 from Charge rolls made for that enemy unit."}},
+
+{"id": "thousand-sons/flow-of-magic", "faction": "thousand_sons",
+ "todo": "Hexwarp Thrallband > Flow of Magic, 3o paragrafo: 'Each time a THOUSAND SONS model from your army makes a Psychic Attack, re-roll a Wound roll of 1. If a THOUSAND SONS model (excluding VEHICLE models) is wholly within your army's Flow of Magic, each time it makes a Psychic Attack, add 1 to the Wound roll instead.'"},
+
+{"id": "thousand-sons/umbralefic-crystal", "faction": "thousand_sons",
+ "enhancement": "Umbralefic Crystal",
+ "set": {"legend": "{THOUSAND SONS} model only.", "text": "(Once per battle, per army) In your Command phase, if this unit is unengaged, you can use this ability. If you do:\n- If this unit is on the battlefield, place this unit in strategic reserves.\n- This unit has Deep Strike until the start of your next Shooting phase.\n- This unit must make an ingress move in your next Movement phase (including in your first turn)."}},
+
+{"id": "tyranids/enraged-reserves", "faction": "tyranids",
+ "detachment": "Crusher Stampede", "enhancement": "Enraged Reserves",
+ "set": {"legend": "{TYRANIDS MONSTER} model only.", "text": "If the bearer is destroyed by a melee attack, if it has not fought this phase, roll one D6: on a 2+, do not remove it from play. It can fight after the attacking model's unit has finished making its attacks, and is then removed from play."}},
+
+{"id": "tyranids/subdermal-cysts", "faction": "tyranids",
+ "detachment": "Crusher Stampede", "stratagem": "Massive Impact",
+ "set": {"name": "Subdermal Cysts", "cp": "2CP", "fields": {
+   "when": "Your opponent's Shooting phase or the Fight phase, when an enemy unit targets a friendly {TYRANIDS MONSTER} unit.",
+   "target": "That {TYRANIDS MONSTER} unit.",
+   "effect": "Attacks that target your unit have -1 D until that enemy unit has attacked."}}},
+
+{"id": "tyranids/enhanced-senses", "faction": "tyranids",
+ "detachment": "Crusher Stampede", "enhancement": "Null Nodules",
+ "set": {"name": "Enhanced Senses", "tags": ["Upgrade"], "legend": "{CARNIFEXES} unit only.", "text": "This unit has +1 BS."}},
+
+{"id": "tyranids/untrammelled-ferocity", "faction": "tyranids",
+ "detachment": "Crusher Stampede", "stratagem": "Untrammelled Ferocity",
+ "set": {"fields": {
+   "when": "Your Movement/Charge phase, when a friendly {TYRANIDS MONSTER} unit is selected to move or declares a charge.",
+   "target": "That {TYRANIDS MONSTER} unit.",
+   "effect": "Your unit has {MOBILE}."}}}
+
+]
+}
