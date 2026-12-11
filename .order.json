@@ -1,0 +1,1711 @@
+{
+ "adepta_sororitas/strats/army_of_faith": [
+  "shield_of_faith",
+  "light_of_the_emperor",
+  "divine_guidance",
+  "faith_and_fury",
+  "angelic_descent",
+  "blinding_radiance"
+ ],
+ "adepta_sororitas/strats/bringers_of_flame": [
+  "cleansing_flames",
+  "shield_of_aversion",
+  "righteous_blows",
+  "rites_of_fire",
+  "blazing_ire",
+  "carry_forth_the_faithful"
+ ],
+ "adepta_sororitas/strats/champions_of_faith": [
+  "path_of_the_righteous",
+  "bastion_of_faith",
+  "to_the_heart_of_heresy",
+  "shield_of_denial",
+  "indefatigable_dedication",
+  "suffer_not_the_unfaithful"
+ ],
+ "adepta_sororitas/strats/chorus_of_condemnation": [
+  "devastating_reprise",
+  "harmonised_exorcism",
+  "inspirational_battle_canticles"
+ ],
+ "adepta_sororitas/strats/hallowed_martyrs": [
+  "righteous_vengeance",
+  "divine_intervention",
+  "sanctified_immolation",
+  "suffering_and_sacrifice",
+  "praise_the_fallen",
+  "spirit_of_the_martyr"
+ ],
+ "adepta_sororitas/strats/penitent_host": [
+  "passion_of_the_penitent",
+  "purity_of_suffering",
+  "lash_of_guilt",
+  "final_redemption",
+  "boundless_zeal",
+  "devout_fanaticism"
+ ],
+ "adepta_sororitas/strats/sacred_champions": [
+  "faithful_fortitude",
+  "unflinching_determination",
+  "sanctified_blows"
+ ],
+ "adeptus_custodes/strats/aquilan_shield": [
+  "rapid_reactions",
+  "manoeuvre_and_fire",
+  "tip_of_the_talon"
+ ],
+ "adeptus_custodes/strats/auric_champions": [
+  "duty_unto_death",
+  "gilded_champion"
+ ],
+ "adeptus_custodes/strats/dread_host": [
+  "golden_light_of_the_moiraides",
+  "preternatural_rapidity",
+  "lightning_wrath"
+ ],
+ "adeptus_custodes/strats/emissaries_imperatus": [
+  "bearers_of_his_light",
+  "slayers_of_nightmares",
+  "selfless_service"
+ ],
+ "adeptus_custodes/strats/emperors_chosen": [
+  "impenetrable_bastion",
+  "in_auramite_clad",
+  "superhuman_focus"
+ ],
+ "adeptus_custodes/strats/grav_assault_force": [
+  "advanced_stabilisers",
+  "victory_before_death",
+  "inevitable_annihilation"
+ ],
+ "adeptus_custodes/strats/guardians_of_the_throne": [
+  "superhuman_focus",
+  "shield_of_honour",
+  "unlimited_endurance",
+  "swift_as_the_eagle",
+  "in_auramite_clad",
+  "prime_target"
+ ],
+ "adeptus_custodes/strats/honoured_companions": [
+  "avenge_the_fallen",
+  "emperor_s_domain",
+  "swift_as_the_eagle"
+ ],
+ "adeptus_custodes/strats/lions_of_the_emperor": [
+  "fury_of_the_emperor",
+  "unleash_the_lions",
+  "vigil_unending"
+ ],
+ "adeptus_custodes/strats/might_of_the_moritoi": [
+  "unstoppable_momentum",
+  "honoured_interred",
+  "unceasing_onslaught"
+ ],
+ "adeptus_custodes/strats/null_maiden_vigil": [
+  "psy_chaff_volley",
+  "purgation_sweep",
+  "anathema_blademastery"
+ ],
+ "adeptus_custodes/strats/shadowkeepers": [
+  "indomitable_guardians",
+  "no_escape",
+  "grim_responsibility"
+ ],
+ "adeptus_custodes/strats/solar_watch": [
+  "at_spear_s_length",
+  "gravimetric_grenade",
+  "inexorable"
+ ],
+ "adeptus_mechanicus/strats/cohort_acquisitus": [
+  "repolarised_augurs",
+  "defect_scrutiny",
+  "clandestine_reposition"
+ ],
+ "adeptus_mechanicus/strats/cohort_cybernetica": [
+  "motive_imperative",
+  "auto_divinatory_targeting",
+  "benevolence_of_the_omnissiah",
+  "machine_spirit_resurgent",
+  "machine_superiority",
+  "transcendent_cogitation"
+ ],
+ "adeptus_mechanicus/strats/data_psalm_conclave": [
+  "chant_of_the_remorseless_fist",
+  "luminescent_blessing",
+  "incantation_of_the_iron_soul",
+  "verse_of_vengeance",
+  "tribute_of_emphatic_veneration",
+  "litany_of_the_electromancer"
+ ],
+ "adeptus_mechanicus/strats/eradication_cohort": [
+  "precision_onslaught",
+  "analytic_reprisals",
+  "unrelenting_aggression",
+  "threatcogitation_targeters",
+  "servodriven_charge",
+  "unshackled_wrath"
+ ],
+ "adeptus_mechanicus/strats/explorator_maniple": [
+  "priority_reclamation",
+  "auto_oracular_retrieval",
+  "cached_acquisition",
+  "reactive_safeguard",
+  "incense_exhausts",
+  "infoslave_skull"
+ ],
+ "adeptus_mechanicus/strats/haloscreed_battle_clade": [
+  "targeting_override",
+  "eradication_protocols",
+  "neural_overload",
+  "aggressive_impulse",
+  "guided_retreat",
+  "analytical_divination"
+ ],
+ "adeptus_mechanicus/strats/lords_of_the_forge": [
+  "scriptural_prognosis",
+  "overloaded_safeguards",
+  "holy_avarice"
+ ],
+ "adeptus_mechanicus/strats/luminen_auto_choir": [
+  "echoes_of_the_conduit_wars",
+  "chant_of_electrotraction",
+  "momentum_feedback"
+ ],
+ "adeptus_mechanicus/strats/rad_zone_corps": [
+  "aggressor_imperative",
+  "baleful_halo",
+  "pre_calibrated_purge_solution",
+  "bulwark_imperative",
+  "extinction_order",
+  "lethal_dosage"
+ ],
+ "adeptus_mechanicus/strats/skitarii_hunter_cohort": [
+  "expedited_purge_protocol",
+  "shroud_protocols",
+  "programmed_withdrawal",
+  "binharic_offence",
+  "isolate_and_destroy",
+  "bionic_endurance"
+ ],
+ "aeldari/strats/armoured_warhost": [
+  "layered_wards",
+  "vectored_engines",
+  "soulsight"
+ ],
+ "aeldari/strats/aspect_host": [
+  "preternatural_precision",
+  "warrior_focus",
+  "doom_inescapable",
+  "to_their_final_breath",
+  "khaines_vengeance",
+  "skyborne_sanctuary"
+ ],
+ "aeldari/strats/corsair_coterie": [
+  "pirates_due",
+  "vengeful_sorrow",
+  "lethal_ruse",
+  "cloak_and_shadow",
+  "into_the_breach",
+  "outcast_ambush"
+ ],
+ "aeldari/strats/devoted_of_ynnead": [
+  "emissaries_of_ynnead",
+  "macabre_resilience",
+  "soulsight",
+  "parting_the_veil",
+  "death_answers_death",
+  "pall_of_dread"
+ ],
+ "aeldari/strats/eldritch_raiders": [
+  "no_prey_too_big",
+  "yriels_example",
+  "withdraw_and_reinforce",
+  "raiders_spoils",
+  "ruthless_killers",
+  "impeding_fire"
+ ],
+ "aeldari/strats/fateful_performance": [
+  "exit_the_stage",
+  "deceptive_feint",
+  "heroes_fall"
+ ],
+ "aeldari/strats/ghosts_of_the_webway": [
+  "staged_death",
+  "exit_the_stage",
+  "bloody_dance",
+  "tricksters_retort",
+  "mocking_flight",
+  "heroes_fall"
+ ],
+ "aeldari/strats/guardian_battlehost": [
+  "vauls_vengeance",
+  "shield_nodes",
+  "warding_salvoes",
+  "blades_of_asuryan",
+  "cost_of_victory",
+  "time_to_strike"
+ ],
+ "aeldari/strats/path_of_the_outcast": [
+  "nomads_of_the_hidden_way",
+  "casting_back_the_veil",
+  "eldritch_suppression"
+ ],
+ "aeldari/strats/seer_council": [
+  "fate_inescapable",
+  "ishas_fury",
+  "forewarned",
+  "presentiment_of_dread",
+  "psychic_shield",
+  "unshrouded_truth"
+ ],
+ "aeldari/strats/serpents_brood": [
+  "skyward_lunge",
+  "weaving_stride",
+  "weavers_coils",
+  "striking_stride",
+  "venomous_wrath",
+  "fangs_of_the_brood"
+ ],
+ "aeldari/strats/spirit_conclave": [
+  "seers_eye",
+  "crushing_strides",
+  "wraithbone_armour",
+  "blades_from_beyond",
+  "soul_bridge",
+  "spirit_token"
+ ],
+ "aeldari/strats/twilight_flickers": [
+  "phantasmal_mirage",
+  "captivating_performance",
+  "presaged_rehearsal"
+ ],
+ "aeldari/strats/warhost": [
+  "blitzing_firepower",
+  "lightning_fast_reactions",
+  "skyborne_sanctuary",
+  "webway_tunnel",
+  "feigned_retreat",
+  "fire_and_fade"
+ ],
+ "aeldari/strats/windrider_host": [
+  "death_from_on_high",
+  "spiralling_evasion",
+  "focused_firepower",
+  "overflight",
+  "wind_of_blades",
+  "daring_riders"
+ ],
+ "astra_militarum/strats/abhuman_auxiliaries": [
+  "stirred_to_action",
+  "low_profile",
+  "thick_skulled_obdurance"
+ ],
+ "astra_militarum/strats/armoured_infantry": [
+  "order_the_advance",
+  "opening_salvo",
+  "combined_fire",
+  "supporting_ordnance",
+  "mobile_firebase",
+  "burst_of_speed"
+ ],
+ "astra_militarum/strats/bridgehead_strike": [
+  "servodesignators",
+  "firing_hot",
+  "on_my_position"
+ ],
+ "astra_militarum/strats/combined_arms": [
+  "stalwart_protector",
+  "coordinated_action",
+  "fields_of_fire",
+  "inspired_command",
+  "flexible_command",
+  "reinforcements"
+ ],
+ "astra_militarum/strats/designation_force": [
+  "triggered_alerts",
+  "close_range_detection",
+  "sump_smog_screen"
+ ],
+ "astra_militarum/strats/grizzled_company": [
+  "additional_armour",
+  "veteran_sharpshooters",
+  "no_retreat",
+  "snap_to_it",
+  "purging_fire",
+  "mordian_minute"
+ ],
+ "astra_militarum/strats/hammer_of_the_emperor": [
+  "blazing_advance",
+  "furious_cannonade",
+  "final_hour",
+  "tactical_withdrawal",
+  "crash_through",
+  "ablative_plating"
+ ],
+ "astra_militarum/strats/mechanised_assault": [
+  "clear_and_secure",
+  "swift_interception",
+  "hasty_extraction",
+  "rapid_dispersal",
+  "move_out",
+  "vox_relay"
+ ],
+ "astra_militarum/strats/recon_element": [
+  "scouting_outriders",
+  "crack_shots",
+  "draw_them_out",
+  "courageous_diversion",
+  "scramble_field",
+  "tanglefoot_grenades"
+ ],
+ "astra_militarum/strats/siege_regiment": [
+  "trench_fighters",
+  "callous_sacrifice",
+  "over_the_top",
+  "furious_fusillade",
+  "flare_burst",
+  "minefield"
+ ],
+ "astra_militarum/strats/steel_hammer": [
+  "accuracy_under_pressure",
+  "engine_of_wrath",
+  "adamantine_behemoth",
+  "imposing_arrival",
+  "withering_firepower",
+  "shattering_salvo"
+ ],
+ "chaos_daemons/strats/blood_legion": [
+  "sheathed_in_brass",
+  "fools_flight",
+  "blood_begets_skulls",
+  "skulls_beget_blood",
+  "gorehungry_onslaught",
+  "wrath_undeniable"
+ ],
+ "chaos_daemons/strats/cavalcade_of_chaos": [
+  "inescapable_manifestations",
+  "warp_riders",
+  "from_beyond_the_veil"
+ ],
+ "chaos_daemons/strats/daemonic_incursion": [
+  "daemonic_invulnerability",
+  "the_realm_of_chaos",
+  "draught_of_terror",
+  "denizens_of_the_warp",
+  "warp_surge",
+  "corrupt_realspace"
+ ],
+ "chaos_daemons/strats/legion_of_excess": [
+  "archagonists",
+  "overwhelming_excess",
+  "cavalcade_of_blades",
+  "rapturous_agony",
+  "phantasmal_longing",
+  "sensory_excruciation"
+ ],
+ "chaos_daemons/strats/lords_of_the_warp": [
+  "carnival_of_excess",
+  "call_to_murder",
+  "skirling_magicks",
+  "bilious_blessing"
+ ],
+ "chaos_daemons/strats/plague_legion": [
+  "seeping_virulence",
+  "fever_visions",
+  "murkshadows",
+  "plague_of_woes",
+  "rot_and_renewal",
+  "foetid_resurgence"
+ ],
+ "chaos_daemons/strats/scintillating_legion": [
+  "pyrogenesis",
+  "fateborne_nightmares",
+  "impossible_eclipse",
+  "flickering_reality",
+  "ficklefire",
+  "delirium_unmade"
+ ],
+ "chaos_daemons/strats/shadow_legion": [
+  "encroaching_darkness",
+  "death_denied",
+  "shade_path",
+  "spiteful_demise",
+  "channelled_wrath",
+  "binding_shadow"
+ ],
+ "chaos_daemons/strats/warptide": [
+  "incorporeal_entities",
+  "daemonic_infestation",
+  "soulseeing"
+ ],
+ "chaos_knights/strats/bastions_of_tyranny": [
+  "rune_cursed_stronghold",
+  "pitiless_focus",
+  "intimidating_reminder"
+ ],
+ "chaos_knights/strats/helhunt_lance": [
+  "flush_the_quarry",
+  "merciless_fusillade",
+  "beasthide_manifestation",
+  "contemptuous_volleys",
+  "feral_arrogance",
+  "goaded_beast"
+ ],
+ "chaos_knights/strats/houndpack_lance": [
+  "hungry_for_combat",
+  "vox_howl",
+  "animalistic_rage",
+  "encircling_pack",
+  "harrying_hounds",
+  "cunning_hunter"
+ ],
+ "chaos_knights/strats/hunting_warpack": [
+  "stalking_focus",
+  "insensate_bloodthirst",
+  "leash_of_the_masters"
+ ],
+ "chaos_knights/strats/iconoclast_fiefdom": [
+  "avenge_the_masters",
+  "dark_sacrifice",
+  "coursing_thralls"
+ ],
+ "chaos_knights/strats/infernal_lance": [
+  "hellforged_construction",
+  "profane_symbiosis",
+  "corrupting_taint",
+  "unleash_balefire",
+  "warp_vision",
+  "diabolic_bulwark"
+ ],
+ "chaos_knights/strats/lords_of_dread": [
+  "crushed_like_vermin",
+  "trophy_hunter",
+  "titanic_duel",
+  "runes_of_disdain",
+  "spiteful_demise",
+  "claimed_for_the_dark_gods"
+ ],
+ "chaos_knights/strats/traitoris_lance": [
+  "conquerors_without_mercy",
+  "imperious_advance",
+  "a_long_leash",
+  "disdain_for_the_weak",
+  "storm_of_darkness",
+  "pterrorshades"
+ ],
+ "chaos_space_marines/strats/cabal_of_chaos": [
+  "infernal_vigour",
+  "fleshy_curse",
+  "wreathed_in_warpflame"
+ ],
+ "chaos_space_marines/strats/chaos_cult": [
+  "chosen_for_glory",
+  "infernal_sacrifice",
+  "crazed_focus",
+  "selfless_demise",
+  "reckless_haste",
+  "mortal_thralls"
+ ],
+ "chaos_space_marines/strats/creations_of_bile": [
+  "specimens_for_the_spider",
+  "masters_are_watching",
+  "autostimulants",
+  "diabolic_regeneration",
+  "delayed_mutations",
+  "monstrous_visages"
+ ],
+ "chaos_space_marines/strats/cult_of_the_arkifane": [
+  "soul_tally_offering",
+  "touch_of_the_arkifane",
+  "balefire_boon",
+  "biomechanoid_regeneration",
+  "unholy_fortitude",
+  "forge_fire_surge"
+ ],
+ "chaos_space_marines/strats/deceptors": [
+  "pick_them_off",
+  "from_all_sides",
+  "coils_of_deception",
+  "relentless_pursuit",
+  "scrambled_coordinates",
+  "detonator"
+ ],
+ "chaos_space_marines/strats/devotees_of_destruction": [
+  "undying_hatred",
+  "snare_of_fire",
+  "ruinations_bounty"
+ ],
+ "chaos_space_marines/strats/dread_talons": [
+  "pitiless_hunters",
+  "depthless_cruelty",
+  "bloody_example",
+  "merciless_pursuit",
+  "relentless_terror",
+  "screaming_descent"
+ ],
+ "chaos_space_marines/strats/fellhammer_siege_host": [
+  "pitiless_cannonade",
+  "point_blank_destruction",
+  "persistent_assailants",
+  "brutal_attrition",
+  "steadfast_determination",
+  "siegecraft"
+ ],
+ "chaos_space_marines/strats/hurons_marauders": [
+  "reavers_flurry",
+  "hardened_killers",
+  "seize_the_prize",
+  "at_the_tyrants_command",
+  "to_the_favoured_the_spoils",
+  "encircling_surge"
+ ],
+ "chaos_space_marines/strats/murdertalon_raiders": [
+  "warp_twisted_terrors",
+  "plunging_talons",
+  "raking_pass"
+ ],
+ "chaos_space_marines/strats/nightmare_hunt": [
+  "sadistic_display",
+  "prey_on_the_weak",
+  "malicious_surge",
+  "horrific_incursion",
+  "relentless_terror",
+  "talons_sunk_deep"
+ ],
+ "chaos_space_marines/strats/pactbound_zealots": [
+  "profane_zeal",
+  "skinshift",
+  "eye_of_the_gods",
+  "torpefying_refrain",
+  "festering_miasma",
+  "eternal_hate"
+ ],
+ "chaos_space_marines/strats/renegade_raiders": [
+  "scour_and_seize",
+  "unfailingly_obdurate",
+  "ruinous_raid",
+  "reavers_haste",
+  "opportunistic_raiders",
+  "warpcharged_engines"
+ ],
+ "chaos_space_marines/strats/renegade_warband": [
+  "corrupted_munitions",
+  "vengeful_destruction",
+  "never_outgunned",
+  "renegade_claim",
+  "reavers_reaction",
+  "undying_hatred"
+ ],
+ "chaos_space_marines/strats/soulforged_warpack": [
+  "desperate_pledge",
+  "daemonic_possession",
+  "glut_of_souls",
+  "feeding_frenzy",
+  "predatory_pursuit",
+  "unstoppable_rampage"
+ ],
+ "chaos_space_marines/strats/veterans_of_the_long_war": [
+  "let_the_galaxy_burn",
+  "contemptuous_disregard",
+  "bringers_of_despair",
+  "endless_ire",
+  "millennia_of_experience",
+  "black_crusade"
+ ],
+ "chaos_space_marines/strats/warpstrike_champions": [
+  "portal_of_spite",
+  "empyric_dislocation",
+  "siegebreaker_strike",
+  "warp_flicker",
+  "warp_tainted",
+  "armour_of_corruption"
+ ],
+ "death_guard/strats/champions_of_contagion": [
+  "blessings_of_filth",
+  "malignance_magnified",
+  "grotesque_fortitude",
+  "mobile_vector",
+  "rabid_infusion",
+  "deaths_heads"
+ ],
+ "death_guard/strats/contagion_engines": [
+  "soulrot_flux",
+  "bloodrust_deluge",
+  "fresh_vectors"
+ ],
+ "death_guard/strats/death_lords_chosen": [
+  "grim_reapers",
+  "blooming_pestilence",
+  "signal_pox",
+  "undying_spite",
+  "mortarion_s_teachings",
+  "sickening_impact"
+ ],
+ "death_guard/strats/flyblown_host": [
+  "droning_horror",
+  "nauseating_paroxysms",
+  "eye_of_the_swarm"
+ ],
+ "death_guard/strats/mortarions_hammer": [
+  "drawn_to_despair",
+  "blighted_land",
+  "relentless_grind",
+  "stinking_mire",
+  "font_of_filth",
+  "eyestinger_storm"
+ ],
+ "death_guard/strats/paragons_of_putrescence": [
+  "aggravus_spasms",
+  "territorial_infection",
+  "simultaneous_contamination"
+ ],
+ "death_guard/strats/shamblerot_vectorium": [
+  "gnawing_hunger",
+  "smeared_with_filth",
+  "shambling_wall",
+  "shock_and_horror",
+  "hidden_amongst_the_dead",
+  "grip_of_the_walking_pox"
+ ],
+ "death_guard/strats/tallyband_summoners": [
+  "clutching_corruption",
+  "mireslick",
+  "fleshy_avalanche",
+  "all_is_rot",
+  "persistent_pests",
+  "avatars_of_decay"
+ ],
+ "death_guard/strats/virulent_vectorium": [
+  "disgustingly_resilient",
+  "plaguesurge",
+  "leechspore_eruption",
+  "putrid_detonation",
+  "creeping_blight",
+  "overwhelming_generosity"
+ ],
+ "drukhari/strats/covenite_coterie": [
+  "connoisseurs_of_pain",
+  "poisoners_art",
+  "symphony_of_suffering",
+  "postmortality",
+  "enfolding_nightmare",
+  "distillers_of_fear"
+ ],
+ "drukhari/strats/exhibition_of_slaughter": [
+  "acrobatic_display",
+  "planned_strikes",
+  "sculpting_the_stage"
+ ],
+ "drukhari/strats/kabalite_agonysts": [
+  "prioritised_victim",
+  "killers_from_the_dark_spires",
+  "shadows_reach"
+ ],
+ "drukhari/strats/kabalite_cartel": [
+  "taken_alive",
+  "making_a_point",
+  "tailored_toxins",
+  "enemies_without_number",
+  "double_cross",
+  "deadly_deceivers"
+ ],
+ "drukhari/strats/realspace_raiders": [
+  "insensible_to_pain",
+  "instinctive_spite",
+  "eager_for_the_kill",
+  "fighting_shadows",
+  "dark_harvest",
+  "raid_and_fade"
+ ],
+ "drukhari/strats/reapers_wager": [
+  "murderers_circus",
+  "malicious_frenzy",
+  "shorten_the_odds",
+  "dance_macabre",
+  "scintillating_tempo",
+  "fateful_role"
+ ],
+ "drukhari/strats/skysplinter_assault": [
+  "skyborne_annihilation",
+  "pounce_on_the_prey",
+  "swooping_mockery",
+  "vicious_blades",
+  "wraithlike_retreat",
+  "night_shield"
+ ],
+ "drukhari/strats/spectacle_of_spite": [
+  "a_challenge_met",
+  "acrobatic_display",
+  "deadly_debut",
+  "preternatural_agility",
+  "feigned_weakness",
+  "berserk_fugue"
+ ],
+ "drukhari/strats/tools_of_torment": [
+  "urgent_metamorphosis",
+  "salting_the_wound",
+  "dividends_of_agony"
+ ],
+ "emperors_children/strats/carnival_of_excess": [
+  "sustained_by_agony",
+  "sycophantic_surge",
+  "uncanny_reactions",
+  "ecstatic_slaughter",
+  "violent_crescendo",
+  "dark_apparitions"
+ ],
+ "emperors_children/strats/coterie_of_the_conceited": [
+  "martial_perfection",
+  "unshakeable_opponents",
+  "unbound_arrogance",
+  "protection_of_the_dark_prince",
+  "embrace_the_pain",
+  "armour_of_abhorrence"
+ ],
+ "emperors_children/strats/court_of_the_phoenician": [
+  "close_quarters_excruciation",
+  "sinuous_breach",
+  "prideful_superiority",
+  "contemptuous_disregard",
+  "catalytic_stimulus",
+  "euphoric_inspiration"
+ ],
+ "emperors_children/strats/elegant_brutes": [
+  "warp_plunge",
+  "delight_in_agony",
+  "psychedelic_soulflame"
+ ],
+ "emperors_children/strats/frenzied_host": [
+  "absolute_sensory_overload",
+  "agonised_cacophony",
+  "possessive_mania"
+ ],
+ "emperors_children/strats/mercurial_host": [
+  "capricious_reactions",
+  "honour_the_prince",
+  "combat_stimms",
+  "violent_excess",
+  "dark_vigour",
+  "cruel_raiders"
+ ],
+ "emperors_children/strats/peerless_bladesmen": [
+  "incessant_violence",
+  "cruel_bladesman",
+  "deft_parry",
+  "death_ecstasy",
+  "terrifying_spectacle",
+  "cut_down_the_weak"
+ ],
+ "emperors_children/strats/rapid_evisceration": [
+  "dynamic_breakthrough",
+  "outflanking_strike",
+  "reactive_disembarkation",
+  "onto_the_next",
+  "ceaseless_onslaught",
+  "advance_and_claim"
+ ],
+ "emperors_children/strats/slaaneshs_chosen": [
+  "refusal_to_be_outdone",
+  "heightened_jealousy",
+  "devoted_duellists",
+  "diabolic_majesty",
+  "vengeful_surge",
+  "beautiful_death"
+ ],
+ "emperors_children/strats/spectacle_of_slaughter": [
+  "honour_is_for_fools",
+  "single_minded_strike",
+  "intoxicated_by_triumph"
+ ],
+ "genestealer_cults/strats/biosanctic_broodsurge": [
+  "stimulated_bio_surge",
+  "hyper_metabolic_vigour",
+  "gene_twisted_muscle",
+  "saintly_paroxysm",
+  "bio_horror_revelation",
+  "evasive_vanguard"
+ ],
+ "genestealer_cults/strats/brood_brother_auxilia": [
+  "symbiotic_destruction",
+  "a_dark_network",
+  "in_the_shadow_of_iron",
+  "suppress_and_overwhelm",
+  "acceptable_losses",
+  "regimental_reinforcements"
+ ],
+ "genestealer_cults/strats/final_day": [
+  "divine_imperative",
+  "avenge_the_star_children",
+  "hyperferocity",
+  "psi_surge",
+  "darting_attacks",
+  "resistance_tunnels"
+ ],
+ "genestealer_cults/strats/heroes_of_the_uprising": [
+  "living_up_to_legend",
+  "surging_broodworship",
+  "loyal_to_the_end"
+ ],
+ "genestealer_cults/strats/host_of_ascension": [
+  "primed_and_readied",
+  "coordinated_trap",
+  "return_to_the_shadows",
+  "lying_in_wait",
+  "a_deadly_snare",
+  "tunnel_crawlers"
+ ],
+ "genestealer_cults/strats/outlander_claw": [
+  "deft_manoeuvring",
+  "close_range_shoot_out",
+  "devoted_crew",
+  "rapid_feint",
+  "along_shadowed_trails",
+  "encircling_the_prey"
+ ],
+ "genestealer_cults/strats/purestrain_broodswarm": [
+  "lurk_and_strike",
+  "inhuman_reactions",
+  "crawling_horror"
+ ],
+ "genestealer_cults/strats/xenocreed_congregation": [
+  "frenzied_devotion",
+  "vengeance_for_the_martyr",
+  "tireless_fervour",
+  "the_downtrodden_rise",
+  "the_path_of_anguish",
+  "transcendent_celerity"
+ ],
+ "genestealer_cults/strats/xenocult_masses": [
+  "slunk_from_the_underbelly",
+  "eyes_of_the_cult",
+  "fanatical_hail"
+ ],
+ "grey_knights/strats/argent_assault": [
+  "truesilver_aegis",
+  "a_threat_ended",
+  "aura_of_vengeance"
+ ],
+ "grey_knights/strats/augurium_task_force": [
+  "aggressive_anticipation",
+  "appointed_hour",
+  "forewarned_evasion",
+  "necessary_end",
+  "redirected_strike",
+  "mirage_of_echoes"
+ ],
+ "grey_knights/strats/banishers": [
+  "hexwrought_reprisal",
+  "warding_chant",
+  "chaos_bane",
+  "celerity",
+  "circle_of_sanctuary",
+  "shadow_of_anarch"
+ ],
+ "grey_knights/strats/brotherhood_strike": [
+  "purgation_pattern",
+  "shining_veil",
+  "combat_manifestation",
+  "duty_unending",
+  "expeditious_exit",
+  "truesilver_channelling"
+ ],
+ "grey_knights/strats/fires_of_purgation": [
+  "focused_immolation",
+  "spiritsear",
+  "soul_locked"
+ ],
+ "grey_knights/strats/hallowed_conclave": [
+  "giants_of_the_battlefield",
+  "point_blank_purgation",
+  "unending_fidelity",
+  "grind_them_underfoot",
+  "precognitive_strategies",
+  "shining_resolve"
+ ],
+ "grey_knights/strats/immaterial_interdiction": [
+  "blades_from_the_beyond",
+  "responsive_displacement",
+  "by_thought_alone"
+ ],
+ "grey_knights/strats/sanctic_spearhead": [
+  "abominus_class_targets",
+  "truesilver_will",
+  "redoubled_assault",
+  "argent_wrath",
+  "force_wave",
+  "armoured_aegis"
+ ],
+ "grey_knights/strats/warpbane_task_force": [
+  "aegis_eternal",
+  "fires_of_covenant",
+  "hallowed_beacon",
+  "sanctified_kill_zone",
+  "repelling_sphere",
+  "flames_of_sanctity"
+ ],
+ "imperial_agents/strats/imperialis_fleet": [
+  "close_quarters_barrage",
+  "masters_of_the_void",
+  "selfless_bodyguard",
+  "violent_acquisition",
+  "emperors_will",
+  "displacer_field"
+ ],
+ "imperial_agents/strats/ordo_hereticus_purgation_force": [
+  "dispense_justice",
+  "execution_order",
+  "line_of_fire",
+  "exact_punishment",
+  "inviolate_jurisdiction",
+  "stun_grenades"
+ ],
+ "imperial_agents/strats/ordo_malleus_daemon_hunters": [
+  "ritual_of_warding",
+  "rites_of_exorcism",
+  "steel_heart",
+  "psybolt_ammunition",
+  "truesilver_armour",
+  "hexagrammic_wards"
+ ],
+ "imperial_agents/strats/ordo_xenos_alien_hunters": [
+  "armour_of_contempt",
+  "adaptive_tactics",
+  "rapid_tactical_relocation",
+  "dragonfire_rounds",
+  "hellfire_rounds",
+  "kraken_rounds"
+ ],
+ "imperial_agents/strats/veiled_blade_elimination_force": [
+  "prime_target",
+  "hyperstimms",
+  "ensnaring_trap",
+  "willsapping_salvo",
+  "orbital_oversight",
+  "blind_grenades"
+ ],
+ "imperial_knights/strats/dominus_foebreakers": [
+  "ground_shaking_strides",
+  "foebreaker_firestorm",
+  "fire_shocked"
+ ],
+ "imperial_knights/strats/freeblade_company": [
+  "strength_from_exile",
+  "noble_sacrifice",
+  "survivor_of_strife",
+  "pointblank_barrage",
+  "flanking_manoeuvres",
+  "full_tilt"
+ ],
+ "imperial_knights/strats/gate_warden_lance": [
+  "drive_them_out",
+  "titanic_bombardment",
+  "steadfast_superiority",
+  "marshal_the_defence",
+  "fortress_of_intimidation",
+  "lancebreaker"
+ ],
+ "imperial_knights/strats/questor_forgepact": [
+  "in_the_shadow_of_giants",
+  "vengeance_of_the_machine_cult",
+  "omnissiahs_grace"
+ ],
+ "imperial_knights/strats/questoris_companions": [
+  "unstoppable_warrior",
+  "driven_by_the_past",
+  "courageous_stand",
+  "titanic_duel",
+  "moment_of_glory",
+  "heros_tread"
+ ],
+ "imperial_knights/strats/spearhead_at_arms": [
+  "exemplars_wisdom",
+  "thin_their_ranks",
+  "virtue_of_courage",
+  "let_duty_be_your_shield",
+  "mantle_of_the_mentor",
+  "squires_ofthe_hunt"
+ ],
+ "imperial_knights/strats/throne_bonded_outriders": [
+  "honoured_to_serve",
+  "neural_lash",
+  "helm_conditioning"
+ ],
+ "imperial_knights/strats/valourstrike_lance": [
+  "thunderstomp",
+  "full_tilt",
+  "tactical_foil",
+  "vow_of_retribution",
+  "run_them_through",
+  "rotate_ion_shields"
+ ],
+ "leagues_of_votann/strats/armoured_trailblazers": [
+  "built_to_last",
+  "coordinated_crossfire",
+  "outflanking_armour"
+ ],
+ "leagues_of_votann/strats/brandfast_oathband": [
+  "bastion_running",
+  "inexorable_efficiency",
+  "vengeance_flare",
+  "opportunistic_escalation",
+  "secure_positions",
+  "illuminated_priority"
+ ],
+ "leagues_of_votann/strats/delve_assault_shift": [
+  "cyberstimm_infusion",
+  "weavewerke_buttress",
+  "tectonic_fracture",
+  "unstoppable_force",
+  "hidden_accessways",
+  "augmented_assault"
+ ],
+ "leagues_of_votann/strats/farseekers": [
+  "no_shot_wasted",
+  "economy_of_motion",
+  "scornful_analysis"
+ ],
+ "leagues_of_votann/strats/hearthband": [
+  "brekkeknots",
+  "fury_of_the_hearth",
+  "superior_craftsmanship",
+  "materialisation_matrices",
+  "sure_of_purpose",
+  "unyielding_aggression"
+ ],
+ "leagues_of_votann/strats/hearthfyre_arsenal": [
+  "wall_of_steel",
+  "unwavering_accuracy",
+  "cogitated_need",
+  "first_concern",
+  "preventative_purge",
+  "delayed_fire_rounds"
+ ],
+ "leagues_of_votann/strats/hearthguard_covenant": [
+  "materialisation_matrices",
+  "brekkeknots",
+  "fury_of_the_hearth"
+ ],
+ "leagues_of_votann/strats/mercenary_oathband": [
+  "grand_artifice",
+  "auxiliary_contract",
+  "new_horizons",
+  "mobile_exploitation",
+  "optimal_expenditure",
+  "privateer_arsenal"
+ ],
+ "leagues_of_votann/strats/needgaard_oathband": [
+  "huntrs_mark",
+  "ancestral_sentence",
+  "honour_of_the_hold",
+  "ordered_retreat",
+  "reactive_reprisal",
+  "void_hardened"
+ ],
+ "leagues_of_votann/strats/persecution_prospect": [
+  "frontier_momentum",
+  "exposed_flaws",
+  "ranger_tactics",
+  "dispersed_formation",
+  "claimstaker_reflex",
+  "adaptable_avarice"
+ ],
+ "necrons/strats/annihilation_legion": [
+  "masks_of_death",
+  "insanitys_ire",
+  "blood_fuelled_cruelty",
+  "pitiless_hunters",
+  "murderous_reanimation",
+  "the_spoor_of_frailty"
+ ],
+ "necrons/strats/awakened_dynasty": [
+  "protocol_of_the_conquering_tyrant",
+  "protocol_of_the_hungry_void",
+  "protocol_of_the_eternal_revenant",
+  "protocol_of_the_vengeful_stars",
+  "protocol_of_the_sudden_storm",
+  "protocol_of_the_undying_legions"
+ ],
+ "necrons/strats/canoptek_court": [
+  "curse_of_the_cryptek",
+  "cynosure_of_eradication",
+  "solar_pulse",
+  "suboptimal_facade",
+  "countertemporal_shift",
+  "reactive_subroutines"
+ ],
+ "necrons/strats/cryptek_conclave": [
+  "molecular_targeting",
+  "untapped_power",
+  "synergistic_empowerment",
+  "potentiality_syphon",
+  "microscarab_swarm",
+  "animus_curse"
+ ],
+ "necrons/strats/cursed_legion": [
+  "spreading_madness",
+  "methodical_murder",
+  "image_of_death",
+  "unnatural_aggression",
+  "driven_to_butchery",
+  "mortis_protocols"
+ ],
+ "necrons/strats/hand_of_the_dynasty": [
+  "dominance_protocols",
+  "will_of_the_conqueror",
+  "nanosaturation"
+ ],
+ "necrons/strats/hypercrypt_legion": [
+  "hyperphasic_recall",
+  "reanimation_crypts",
+  "cosmic_precision",
+  "dimensional_corridor",
+  "entropic_damping",
+  "quantum_deflection"
+ ],
+ "necrons/strats/obeisance_phalanx": [
+  "nanoassembly_protocols",
+  "suffer_no_rival",
+  "enslaved_artifice",
+  "sentinels_of_eternity",
+  "your_time_is_nigh",
+  "territorial_obsession"
+ ],
+ "necrons/strats/pantheon_of_woe": [
+  "chronodistortion",
+  "entrophasic_aura_targeting",
+  "mass_transmogrification",
+  "disharmonisation_cascade",
+  "molecular_erosion",
+  "phase_melding"
+ ],
+ "necrons/strats/skyshroud_spearhead": [
+  "evasive_protocols",
+  "swift_as_death",
+  "omnilocked_strafing"
+ ],
+ "necrons/strats/starshatter_arsenal": [
+  "unyielding_forms",
+  "merciless_reclamation",
+  "dimensional_tunnel",
+  "chronoshift",
+  "reactive_reposition",
+  "endless_servitude"
+ ],
+ "necrons/strats/the_phaeron_s_armoury": [
+  "particle_pulse",
+  "cosmic_storm",
+  "subsurface_quantumweave"
+ ],
+ "orks/strats/blitz_brigade": [
+  "impending_krunch",
+  "keep_it_runnin",
+  "readied_brawlers"
+ ],
+ "orks/strats/bully_boyz": [
+  "hulking_brutes",
+  "too_arrogant_to_die",
+  "armed_to_da_teef"
+ ],
+ "orks/strats/da_big_hunt": [
+  "where_d_ya_fink_you_re_going",
+  "goaded_into_action",
+  "instinctive_hunters"
+ ],
+ "orks/strats/dread_mob": [
+  "dread_power",
+  "crazed_rampage",
+  "stomping_juggernaut"
+ ],
+ "orks/strats/flyboyz": [
+  "flyin_headbutt",
+  "long_uncontrolled_bursts",
+  "whirligig_evasion"
+ ],
+ "orks/strats/green_tide": [
+  "ere_we_go",
+  "mob_mentality",
+  "unbridled_carnage"
+ ],
+ "orks/strats/kult_of_speed": [
+  "speediest_freeks",
+  "delicious_eating_squigs",
+  "dakkastorm"
+ ],
+ "orks/strats/madcap_meks": [
+  "vindictive_artillerists"
+ ],
+ "orks/strats/runt_swarm": [
+  "grot_shields",
+  "scarper",
+  "infested_war_zone"
+ ],
+ "orks/strats/shoota_boyz": [
+  "never_enough_dakka",
+  "kustom_dakka",
+  "glowin_dakka"
+ ],
+ "orks/strats/taktikal_brigade": [
+  "while_their_backs_are_turned",
+  "mind_mostly_on_the_mission",
+  "dubious_restraint"
+ ],
+ "orks/strats/war_horde": [
+  "fungus_fuel_injection",
+  "breakin_heads",
+  "close_range_dakka",
+  "mow_em_down",
+  "orks_is_never_beaten",
+  "hit_em_harder"
+ ],
+ "orks/strats/wreckas": [
+  "gun_crazy_show_offs",
+  "grab_it",
+  "drive_by_bustin"
+ ],
+ "space_marines/strats/angelic_inheritors": [
+  "in_the_shadow_of_great_wings",
+  "instant_of_grace",
+  "strike_now_for_glory",
+  "unto_the_burning_skies",
+  "measured_strategist",
+  "focused_fury"
+ ],
+ "space_marines/strats/assault_brethren": [
+  "armour_of_contempt",
+  "duty_in_death",
+  "gene_wrought_might"
+ ],
+ "space_marines/strats/black_spear_task_force": [
+  "kraken_rounds",
+  "hellfire_rounds",
+  "armour_of_contempt",
+  "site_to_site_teleportation",
+  "adaptive_tactics",
+  "dragonfire_rounds"
+ ],
+ "space_marines/strats/blade_of_ultramar": [
+  "armour_of_contempt",
+  "exemplary_vigilance",
+  "courage_and_honour",
+  "practical_tactics",
+  "tactical_foresight",
+  "ultramarian_adaptivity"
+ ],
+ "space_marines/strats/ceramite_sentinels": [
+  "evasive_repositioning",
+  "establish_supremacy",
+  "priority_strike",
+  "augmented_targeting",
+  "stand_to_the_end",
+  "unyielding_might"
+ ],
+ "space_marines/strats/champions_of_fenris": [
+  "birth_of_a_saga",
+  "heroic_resolve",
+  "champion_s_guidance"
+ ],
+ "space_marines/strats/darkflight_pursuit": [
+  "wings_of_shadow",
+  "skyborne_surveillance",
+  "we_are_vengeance"
+ ],
+ "space_marines/strats/deathwatch_support": [
+  "hellfire_rounds",
+  "kraken_rounds",
+  "dragonfire_rounds",
+  "blackstar_extraction"
+ ],
+ "space_marines/strats/devastator_brethren": [
+  "armour_of_contempt",
+  "hail_of_vengeance",
+  "storm_of_fire"
+ ],
+ "space_marines/strats/encarmine_speartip": [
+  "inexorable_valour",
+  "judgement_of_the_golden_host",
+  "blinding_blurs_of_vengeance"
+ ],
+ "space_marines/strats/fist_of_the_god_emperor": [
+  "doctrinal_flexibility",
+  "avowed_destruction",
+  "angels_defiant"
+ ],
+ "space_marines/strats/forgefathers_seekers": [
+  "wrath_and_ruin",
+  "blazing_earth",
+  "immolation_protocols",
+  "burning_vengeance",
+  "crucible_of_battle",
+  "forged_in_fire"
+ ],
+ "space_marines/strats/gauntlet_task_force": [
+  "duty_is_never_done",
+  "storm_and_secure",
+  "aggressive_disembarkation"
+ ],
+ "space_marines/strats/gladius_task_force": [
+  "storm_of_devastation",
+  "responsive_tactics",
+  "a_worthy_death",
+  "armour_of_contempt",
+  "might_of_angels",
+  "adaptive_strategy"
+ ],
+ "space_marines/strats/gravis_linebreaker_force": [
+  "armoured_impact",
+  "annihilating_force",
+  "purgation_push"
+ ],
+ "space_marines/strats/gravis_siege_force": [
+  "suppression_volleys",
+  "stand_unyielding",
+  "annihilating_force"
+ ],
+ "space_marines/strats/inner_circle_task_force": [
+  "wrath_of_the_lion",
+  "duty_unto_death",
+  "relic_teleportarium"
+ ],
+ "space_marines/strats/ironclad_champions": [
+  "adamantine_terror",
+  "upstoppable_advance",
+  "mercy_is_weakness"
+ ],
+ "space_marines/strats/ironstorm_spearhead": [
+  "might_of_the_machine_spirit",
+  "layered_ceramite",
+  "headhunter_doctrine"
+ ],
+ "space_marines/strats/marshals_household": [
+  "slayers_of_abominations",
+  "unsparing_execution",
+  "blade_of_detestation"
+ ],
+ "space_marines/strats/medusa_s_wrath": [
+  "vengeful_animus",
+  "spirits_of_iron",
+  "ancient_fury",
+  "unbowed_conviction",
+  "power_of_the_machine_spirit",
+  "methodical_brutality"
+ ],
+ "space_marines/strats/phobos_shadow_force": [
+  "tactical_withdrawal",
+  "mortis_snares",
+  "strike_from_the_shadows"
+ ],
+ "space_marines/strats/phobos_shock_force": [
+  "strike_from_the_shadows",
+  "transhuman_reactions",
+  "umbral_evasion"
+ ],
+ "space_marines/strats/saga_of_the_beastslayer": [
+  "unbridled_feroicity",
+  "co_ordinated_strike",
+  "impetuosity"
+ ],
+ "space_marines/strats/saga_of_the_great_wolf": [
+  "battle_instincts",
+  "grimnar_s_command",
+  "fenrisian_ferocity",
+  "fangs_of_the_pack",
+  "wolf_totems",
+  "eye_of_the_pack"
+ ],
+ "space_marines/strats/shadowmark_talon": [
+  "lay_low_the_tyrants",
+  "feint_and_thrust",
+  "suppressed_weapons",
+  "murderous_fusillade",
+  "raptorial_vigilance",
+  "into_darkness"
+ ],
+ "space_marines/strats/spearpoint_task_force": [
+  "flawless_riders",
+  "spear_thrust_and_sabre_swing",
+  "withdraw_and_regroup",
+  "hunter_s_instincts",
+  "mobile_lethality",
+  "evasive_manoeuvers"
+ ],
+ "space_marines/strats/stormlance_task_force": [
+  "wind_swift_evasion",
+  "sudden_onslaught",
+  "hurtling_targets"
+ ],
+ "space_marines/strats/tactical_brethren": [
+  "armour_of_contempt",
+  "domination_fire",
+  "masterful_tactics"
+ ],
+ "space_marines/strats/tacticus_attack_force": [
+  "tactical_focus",
+  "relentless_assault",
+  "transhuman_swiftness"
+ ],
+ "space_marines/strats/tacticus_firestorm_force": [
+  "point_blank_brutality",
+  "for_the_emperor",
+  "relentless_assault"
+ ],
+ "space_marines/strats/terminator_storm_force": [
+  "tactical_dreadnought_fortitude",
+  "merciless_veterans",
+  "gunship_extraction"
+ ],
+ "space_marines/strats/vow_sworn_crusaders": [
+  "for_the_emperor_s_honour",
+  "pious_enmity",
+  "devout_push",
+  "heresy_begets_retribution",
+  "dread_crusaders",
+  "spoor_of_the_unholy"
+ ],
+ "space_marines/strats/wrath_of_the_doomed": [
+  "death_begets_vengeance",
+  "no_barrier_to_retribution",
+  "rage_fuelled_response"
+ ],
+ "space_marines/strats/wrath_of_the_rock": [
+  "in_sacrifice_victory",
+  "lion_s_will",
+  "inescapable_justice",
+  "tactical_mastery",
+  "knights_of_iron",
+  "relics_of_the_dark_age"
+ ],
+ "tau_empire/strats/advanced_acquisition_cadre": [
+  "microdrone_support",
+  "autoreactive_camouflage",
+  "marker_beacon"
+ ],
+ "tau_empire/strats/auxiliary_cadre": [
+  "alien_expertise",
+  "experimental_modifications",
+  "guided_by_unity"
+ ],
+ "tau_empire/strats/experimental_prototype_cadre": [
+  "experimental_ammunition"
+ ],
+ "tau_empire/strats/kauyon": [
+  "point_blank_ambush",
+  "a_tempting_trap",
+  "wall_of_mirrors",
+  "coordinate_to_engage",
+  "combat_embarkation",
+  "photon_grenades"
+ ],
+ "tau_empire/strats/kroot_hunting_pack": [
+  "join_the_hunt",
+  "a_trap_well_laid",
+  "hidden_hunters",
+  "the_grisly_feast",
+  "guerrilla_warriors",
+  "emp_grenades"
+ ],
+ "tau_empire/strats/montka": [
+  "focused_fire",
+  "pinpoint_counter_offensive",
+  "aggressive_mobility",
+  "combat_debarkation",
+  "pulse_onslaught",
+  "counterfire_defence_systems"
+ ],
+ "tau_empire/strats/retaliation_cadre": [
+  "the_arrokon_protocol",
+  "fail_safe_detonator",
+  "the_torchstar_gambit",
+  "the_shortened_blade",
+  "grav_inhibitor_field",
+  "stimm_injectors"
+ ],
+ "thousand_sons/strats/changehost_of_deceit": [
+  "sulphurous_veil",
+  "deceptive_glamour",
+  "chronosorcerous_bleed",
+  "ethereal_phantasm",
+  "fractal_disjunction",
+  "glimmershift_portal"
+ ],
+ "thousand_sons/strats/grand_coven": [
+  "devastating_sorcery",
+  "desecration_of_worlds",
+  "arcane_focus",
+  "psychic_dominion",
+  "destined_by_fate",
+  "egotistical_power"
+ ],
+ "thousand_sons/strats/hexwarp_thrallband": [
+  "kaleidoscopic_tempest",
+  "warding_hex",
+  "through_the_veil",
+  "strands_of_time",
+  "wrath_of_the_doomed",
+  "scouring_warpflame"
+ ],
+ "thousand_sons/strats/ritual_of_regeneration": [
+  "relentless_rebirth",
+  "multitudinous_limbs",
+  "mutagenic_magicks"
+ ],
+ "thousand_sons/strats/rubricae_phalanx": [
+  "unwavering_phalanx",
+  "revenge_of_the_rubricae",
+  "implacable_guardians",
+  "inexorable_advance",
+  "ardent_automata",
+  "infernal_fusillade"
+ ],
+ "thousand_sons/strats/sekhetar_cohort": [
+  "ectoplasmic_extrusion",
+  "arcane_venting",
+  "warp_fields"
+ ],
+ "thousand_sons/strats/servants_of_change": [
+  "the_land_writhes",
+  "temporal_instability",
+  "prismatic_displacement"
+ ],
+ "thousand_sons/strats/warpforged_cabal": [
+  "ensorcelled_infusion",
+  "hex_marked_armour",
+  "mutate_landscape",
+  "malevolent_animus",
+  "cyberspirit_machinations",
+  "warpflame_gargoyles"
+ ],
+ "thousand_sons/strats/warpmeld_pact": [
+  "gift_of_change",
+  "deranged_ferocity",
+  "blessed_transmutations",
+  "touched_by_tzeentch",
+  "twisted_mirage",
+  "warped_vicissitude"
+ ],
+ "tyranids/strats/ambush_predators": [
+  "scanner_gheist",
+  "hypersensory_adaptations",
+  "counterpredation"
+ ],
+ "tyranids/strats/assimilation_swarm": [
+  "rapacious_hunger",
+  "broodguard_impulse",
+  "ablative_carapace",
+  "tyrannoformed",
+  "reclaim_biomass",
+  "secure_biomass"
+ ],
+ "tyranids/strats/crusher_stampede": [
+  "rampaging_monstrosities",
+  "savage_roar",
+  "swarm_guided_salvoes",
+  "massive_impact",
+  "corrosive_viscera",
+  "untrammelled_ferocity"
+ ],
+ "tyranids/strats/invasion_fleet": [
+  "adrenal_surge",
+  "rapid_regeneration",
+  "death_frenzy",
+  "overrun",
+  "predatory_imperative",
+  "endless_swarm"
+ ],
+ "tyranids/strats/subterranean_assault": [
+  "retreat_below",
+  "enfilading_emergence",
+  "tunnel_network",
+  "swarming_assault",
+  "adaptive_optimisation",
+  "replenishing_swarms"
+ ],
+ "tyranids/strats/synaptic_nexus": [
+  "irresistible_will",
+  "synaptic_channelling",
+  "reinforced_hive_node",
+  "imperative_dominance",
+  "override_instincts",
+  "the_smothering_shadow"
+ ],
+ "tyranids/strats/talons_of_the_norn_queen": [
+  "tanglestrike_rounds",
+  "catalytic_biofortification",
+  "lesser_prey"
+ ],
+ "tyranids/strats/unending_swarm": [
+  "teeming_masses",
+  "swarming_masses",
+  "bounding_advance",
+  "synaptic_goading",
+  "preservation_imperative",
+  "unending_waves"
+ ],
+ "tyranids/strats/vanguard_onslaught": [
+  "assassin_beasts",
+  "surprise_assault",
+  "unseen_lurkers",
+  "invisible_hunter",
+  "seeded_broods",
+  "hypersensory_scillia"
+ ],
+ "tyranids/strats/warrior_bioform_onslaught": [
+  "parasitic_payload",
+  "synaptic_micronodes",
+  "alien_physiology"
+ ],
+ "world_eaters/strats/berzerker_warband": [
+  "frenzied_resilience",
+  "hack_and_slash",
+  "blood_offering",
+  "skulls_for_the_skull_throne",
+  "apoplectic_frenzy",
+  "berzerkers_wrath"
+ ],
+ "world_eaters/strats/brazen_engines": [
+  "apoplectic_clarity",
+  "goaded_to_fury",
+  "trail_of_destruction"
+ ],
+ "world_eaters/strats/butchers_of_khorne": [
+  "wrath_beyond_reason",
+  "a_trophy_for_the_throne",
+  "focused_ferocity"
+ ],
+ "world_eaters/strats/cult_of_blood": [
+  "bloodthirsty_horde",
+  "brazen_idol",
+  "bloody_vengeance",
+  "drawn_to_the_slaughter",
+  "in_the_shadow_of_brass_idols",
+  "fail_not_the_blood_god"
+ ],
+ "world_eaters/strats/goretrack_onslaught": [
+  "smash_through",
+  "full_throttle_assault",
+  "unrelenting_advance",
+  "aggressive_disembarkation",
+  "endless_pursuit_of_violence",
+  "fury_unleashed"
+ ],
+ "world_eaters/strats/khorne_daemonkin": [
+  "blessing_of_burning_blood",
+  "daemonic_fury",
+  "a_worthy_skull",
+  "murder_call",
+  "daemontide",
+  "summoned_by_slaughter"
+ ],
+ "world_eaters/strats/possessed_slaughterband": [
+  "daemonic_resistance",
+  "daemonic_strength",
+  "immortal_fury",
+  "rapid_manifestation",
+  "warp_stalkers",
+  "horrifying_violence"
+ ],
+ "world_eaters/strats/vessels_of_wrath": [
+  "scorn_the_witch",
+  "aspire_to_infamy",
+  "punish_the_craven"
+ ]
+}
