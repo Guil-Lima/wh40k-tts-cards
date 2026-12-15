@@ -62,10 +62,45 @@ def fetch(url: str, cache: Path, refetch: bool = False) -> str:
     raise RuntimeError(f"falha ao baixar {url}: HTTP {r.status_code}")
 
 
+# imagens do Wahapedia que sao tabelas (texto transcrito da imagem): grupo -> (cabecalho, linhas)
+IMG_TABLES = {
+    "ContagionRange": (("Battle round", "Contagion Range"),
+                       {"1": ("1st", '3"'), "2": ("2nd", '6"'), "3": ("3rd onwards", '9"')}),
+}
+
+
+def _img_tables(s: BeautifulSoup) -> None:
+    for key, (head, rows) in IMG_TABLES.items():
+        imgs = [i for i in s.find_all("img") if re.search(key + r"(\d)\.png$", i.get("src", ""))]
+        if not imgs:
+            continue
+        groups: dict[int, list] = {}          # a pagina pode repetir o bloco: uma tabela por bloco
+        for i in imgs:
+            box = i.find_parent("div", class_="img-opa") or i
+            groups.setdefault(id(box.parent), []).append((i, box))
+        bg = "style='background-color:#000'"
+        for items in groups.values():
+            html = "<table class='customTable'><tr>" + "".join(f"<td {bg}>{h}</td>" for h in head) + "</tr>"
+            for i, _ in items:
+                n = re.search(key + r"(\d)\.png$", i["src"]).group(1)
+                html += "<tr>" + "".join(f"<td>{c}</td>" for c in rows[n]) + "</tr>"
+            items[0][1].replace_with(BeautifulSoup(html + "</table>", "html.parser"))
+            for _, box in items[1:]:
+                nxt = box.next_sibling
+                if getattr(nxt, "name", None) == "br":
+                    nxt.decompose()
+                box.decompose()
+
+
 def soup_of(text: str) -> BeautifulSoup:
     s = BeautifulSoup(text, "html.parser")
     for t in s.select("script, style"):
         t.decompose()
+    # dentro de tabelas de dados o "fluff" e o nome da linha (ex.: Deeds dos Imperial Knights): fica
+    _img_tables(s)
+    for t in s.select("table.customTable .ShowFluff"):
+        t.name = "div"
+        t["class"] = ["ctfl"]
     for cls in SKIP_CLASSES:
         for t in s.select("." + cls):
             t.decompose()
@@ -142,6 +177,29 @@ def conv(node, bd: int = 0, tt: bool = False, kwtip: bool = False, link: bool = 
         return weapon_table(node)
     if n == "table" and node.select_one(".cruWEwrapAll"):
         return blessing_rows(node)
+    if n == "table" and "customTable" in c:
+        return custom_table(node)
+    if n == "p" and "impact18" in c:        # titulo de item dentro de uma regra (ex.: Agile Manoeuvres)
+        return f"<div class='subh'>{htmllib.escape(node.get_text(' ', strip=True), quote=False)}</div>"
+    if n == "div" and ("dsCharWrap" in c or "cruWarpChargeWrap" in c):
+        nm = node.select_one(".dsCharName, .cruWarpChargeName")
+        vals = [v.get_text(" ", strip=True) for v in node.select(".dsCharValue, .cruWarpChargeTSNumber")]
+        if nm:
+            names = [x.get_text(" ", strip=True) for x in node.select(".dsCharName, .cruWarpChargeName")]
+            if len(names) == len(vals):
+                pairs = zip(names, vals)
+            else:
+                pairs = [(names[0], " ".join(vals))]
+            return "".join(f"<span class='stat'><span class='sn'>{htmllib.escape(a)}</span>{htmllib.escape(b)}</span>"
+                           for a, b in pairs)
+    if n == "span" and "h_custom" in c:
+        return f"<b class='hc'>{kids()}</b>"
+    if n == "span" and "dplus" in c:
+        return "<span class='dplus'>+</span>"
+    if n == "span" and "die" in c:          # badge de dado criado por custom_table
+        return f"<span class='die'>{htmllib.escape(node.get_text(), quote=False)}</span>"
+    if n == "span" and "aeText" in c:
+        return f"<b>{kids()}</b>"
     if n == "u":
         return kids()
     if n in ("ul", "li", "i", "em", "p"):
@@ -149,6 +207,8 @@ def conv(node, bd: int = 0, tt: bool = False, kwtip: bool = False, link: bool = 
     if n == "div":
         if "stratWrapper_CS" in c and node.select_one(".stratName_CS"):
             return dice_row(node)
+        if "ctfl" in c:                     # nome da linha numa customTable (ver soup_of)
+            return f"<i class='fl'>{kids()}</i>"
         if "redExample" in c:
             return f"<div class='example'>{kids()}</div>"
         if "frameBright" in c:
@@ -208,6 +268,83 @@ def blessing_rows(t: Tag) -> str:
         out.append(f"<div class='drow'><div class='dl'><div class='dn'>{name}</div>{body}</div>"
                    f"<span class='dreq'>{''.join(req)}</span></div>")
     return "".join(out)
+
+
+DIE_IMG_RE = re.compile(r"/d([1-6])\.png$")
+BLANK_DIE_RE = re.compile(r"/d6[a-z]+\.png$")      # ex.: d6ts.png = um D6 qualquer (Psychic test)
+
+
+def custom_table(t: Tag) -> str:
+    """Tabela de dados do Wahapedia (table.customTable: D6, battle size, deeds...) -> tabela real.
+    Ícones d1..d6.png viram badges de dado, plus*.png vira '+'; o texto de fluff da celula
+    (ex.: nome do Deed dos Imperial Knights) fica em italico; uma 1a linha com uma so celula
+    preenchida vira o titulo; linhas em caixa alta ou com fundo colorido viram cabecalho."""
+    rows = []
+    for tr in t.find_all("tr"):
+        if tr.find_parent("table") is not t:
+            continue
+        cells = []
+        for td in tr.find_all("td", recursive=False):
+            for img in td.find_all("img"):
+                src = img.get("src", "")
+                m = DIE_IMG_RE.search(src)
+                rep = (f"<span class='die'>{m.group(1)}</span>" if m else
+                       "<span class='die'>D6</span>" if BLANK_DIE_RE.search(src) else
+                       "<span class='dplus'>+</span>" if "plus" in src else "")
+                img.replace_with(BeautifulSoup(rep, "html.parser") if rep else "")
+            for d in td.find_all("div", style=re.compile(r"inline-block")):
+                for inner in d.find_all("div"):
+                    inner.unwrap()
+                d.unwrap()
+            html = clean(conv(td)).strip()
+            span = int(td.get("colspan", 1) or 1)
+            rspan = int(td.get("rowspan", 1) or 1)
+            bg = "background-color" in (td.get("style") or "")
+            cells.append((html, span, bg, td.get_text(" ", strip=True), rspan))
+        if any(h for h, *_ in cells):
+            rows.append(cells)
+    if not rows:
+        return ""
+    ncol = max(sum(s for _, s, *_ in r) for r in rows)
+    title, out, carry = "", [], {}
+    first = rows[0]
+    if len([c for c in first if c[0]]) == 1 and ncol > 1 and len(rows) > 1:
+        title = next(c[0] for c in first if c[0])
+        rows = rows[1:]
+    def looks_head(r):
+        txt = " ".join(c[3] for c in r)
+        return any(c[2] for c in r) or bool(txt.upper() == txt and re.search(r"[A-Z]{3}", txt) and len(txt) < 80)
+    flags = [looks_head(r) for r in rows]
+    nhead = 0
+    while nhead < len(rows) and flags[nhead]:
+        nhead += 1
+    if nhead == len(rows):
+        nhead = 0
+        while nhead < len(rows) and any(c[2] for c in rows[nhead]):
+            nhead += 1
+    for ri, r in enumerate(rows):
+        head = ri < nhead
+        tag = "th" if head else "td"
+        used = sum(s for _, s, *_ in r) + carry.pop(ri, 0)
+        tds = []
+        for i, (h, s, _, _, rs) in enumerate(r):
+            for k in range(1, rs):
+                carry[ri + k] = carry.get(ri + k, 0) + s
+            if i == len(r) - 1 and used < ncol:
+                s += ncol - used
+            if not h and i == len(r) - 1 and len(r) > 1 and tds:    # celula vazia de enfeite no fim
+                prev = tds.pop()
+                s += prev[1]
+                h, rs = prev[0], prev[2]
+            tds.append((h, s, rs))
+        def cell(h, s, rs):
+            short = len(re.sub(r"<[^>]+>", "", h)) <= 14      # coluna de numero/dado: nao quebra
+            attrs = (f" colspan={s}" if s > 1 else "") + (f" rowspan={rs}" if rs > 1 else "") + \
+                (" class='n'" if short and not head else "")
+            return f"<{tag}{attrs}>{h}</{tag}>"
+        out.append("<tr>" + "".join(cell(*t) for t in tds) + "</tr>")
+    cap = f"<div class='ctt'>{title}</div>" if title else ""
+    return f"<div class='ctw'>{cap}<table class='ct'>{''.join(out)}</table></div>"
 
 
 def weapon_table(t: Tag) -> str:
@@ -275,6 +412,22 @@ def parse_card(wrap: Tag) -> dict:
     cp = wrap.select_one(".str11CP")
     typ = wrap.select_one(".str11Type")
     text = wrap.select_one(".str11Text")
+    if text and not any(isinstance(b, Tag) and LABEL_RE.match(b.get_text(strip=True)) for b in text.find_all("b")):
+        for st in list(text.find_all(string=re.compile(r"(^|\n)\s*[A-Z]{4,}:\s"))):
+            if st.parent is not text:
+                continue
+            parts = re.split(r"((?:^|(?<=\n))\s*[A-Z]{4,}:)", str(st))
+            new = []
+            for part in parts:
+                if re.fullmatch(r"\s*[A-Z]{4,}:", part or ""):
+                    b = text.parent and BeautifulSoup("", "html.parser").new_tag("b")
+                    b.string = part.strip()
+                    new.append(b)
+                elif part:
+                    new.append(NavigableString(part))
+            for x in new:
+                st.insert_before(x)
+            st.extract()
     flat = []
     for ch in (text.children if text else []):
         if isinstance(ch, Tag) and "strGreyBg" in classes(ch):
@@ -334,7 +487,8 @@ def walk(node):
         return
     if node.name == "a" and not node.get_text(strip=True):
         return
-    if node.name == "table" and node.select_one(".cruWEwrapAll"):   # Blessings of Khorne: tabela inteira
+    if node.name == "table" and (node.select_one(".cruWEwrapAll") or "customTable" in c
+                                 or node.select_one("table.customTable")):   # tabela inteira (Blessings, D6, battle size...)
         yield ("content", node)
         return
     # qualquer caixa com titulo dentro e aberta (ex.: Corner16_in do Freeblades), senao o titulo some
