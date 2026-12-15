@@ -252,10 +252,38 @@ DICE_CSS = """
 .drow .dor { color: #9aa3b2; font-weight: 700; font-size: 13px; text-transform: uppercase; margin: 0 6px; }
 """
 
+# tabelas de dados do Wahapedia (customTable: D6, battle size, deeds...) e titulos de item (impact18).
+# Fora do BASE_CSS pelo mesmo motivo do DICE_CSS.
+TABLE_CSS = """
+.ctw { margin: 10px 0 6px; }
+.ctt { color: #e3b25a; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; padding: 0 2px 4px;
+       border-bottom: 2px solid #8a6d2f; }
+.ct { border-collapse: collapse; width: 100%; }
+.ct th { background: #2a313d; color: #f0e2c4; font-weight: 700; text-transform: uppercase; font-size: 0.86em;
+         letter-spacing: 0.4px; text-align: left; padding: 5px 8px; }
+.ct td { padding: 6px 8px; border-bottom: 1px dotted #4a5262; vertical-align: middle; }
+.ct tr:last-child td { border-bottom: none; }
+.ct td.n { white-space: nowrap; width: 1%; }
+.ct td b:only-child { color: #f0e2c4; }
+.ct .fl { display: block; color: #e3b25a; font-weight: 700; }
+.ct td > ul { margin: 2px 0 0; }
+.die { display: inline-flex; width: 24px; height: 24px; align-items: center; justify-content: center; border: 2px solid #d9a845;
+       color: #f6e6bf; background: #2c2012; border-radius: 5px; font-weight: 700; font-size: 15px; margin: 1px 2px; vertical-align: middle; }
+.dplus { color: #e3b25a; font-weight: 700; margin: 0 2px; }
+.stat { display: inline-flex; align-items: center; gap: 6px; border: 1.5px solid #8a6d2f; border-radius: 5px; background: #2c2012;
+        color: #f6e6bf; font-weight: 700; padding: 1px 8px; margin: 2px 8px 2px 0; }
+.stat .sn { color: #e3b25a; font-size: 0.8em; letter-spacing: 0.4px; }
+b.hc { color: #e3b25a; }
+.subh { color: #e3b25a; font-weight: 700; text-transform: uppercase; margin: 12px 0 2px; padding-top: 8px;
+        border-top: 1px solid #39404d; }
+"""
+
 
 def page(body: str, width: int, extra_css: str = "", vars_: dict | None = None) -> str:
     if "class='drow'" in body:
         extra_css += DICE_CSS
+    if any(f"class='{k}'" in body for k in ("ctw", "subh", "stat", "hc")):
+        extra_css += TABLE_CSS
     v = "".join(f"--{k}:{val};" for k, val in (vars_ or {}).items())
     return (f"<!DOCTYPE html><html><head><meta charset='utf-8'><style>{BASE_CSS}{extra_css}</style></head>"
             f"<body><div id='card' style='width:{width}px;{v}'>{body}</div></body></html>")
