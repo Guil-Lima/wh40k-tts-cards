@@ -245,6 +245,11 @@ DICE_CSS = """
 .drow .dn { color: #e3b25a; font-weight: 700; text-transform: uppercase; }
 .drow .dd { flex: none; min-width: 30px; text-align: center; border: 2px solid #d9a845; color: #f6e6bf; background: #2c2012;
             border-radius: 6px; font-weight: 700; font-size: 17px; line-height: 1.25; padding: 1px 6px; }
+.drow .dreq { flex: none; display: flex; align-items: center; gap: 4px; }
+.drow .die { width: 26px; height: 26px; display: inline-flex; align-items: center; justify-content: center; border: 2px solid #d9a845;
+             color: #f6e6bf; background: #2c2012; border-radius: 5px; font-weight: 700; font-size: 16px; }
+.drow .dplus { color: #e3b25a; font-weight: 700; font-size: 20px; margin-left: -1px; }
+.drow .dor { color: #9aa3b2; font-weight: 700; font-size: 13px; text-transform: uppercase; margin: 0 6px; }
 """
 
 

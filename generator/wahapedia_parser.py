@@ -140,6 +140,8 @@ def conv(node, bd: int = 0, tt: bool = False, kwtip: bool = False, link: bool = 
         return "<br>"
     if n == "table" and "wTable" in c:
         return weapon_table(node)
+    if n == "table" and node.select_one(".cruWEwrapAll"):
+        return blessing_rows(node)
     if n == "u":
         return kids()
     if n in ("ul", "li", "i", "em", "p"):
@@ -177,6 +179,35 @@ def dice_row(w: Tag) -> str:
     body = clean(conv(tx)) if tx else ""
     badge = f"<span class='dd'>{num}</span>" if num else ""
     return f"<div class='drow'><div class='dl'><div class='dn'>{name}</div>{body}</div>{badge}</div>"
+
+
+def blessing_rows(t: Tag) -> str:
+    """Tabela de Blessings of Khorne (World Eaters): nome em p.impact18, dados requeridos em
+    .cruWEwrap (cruD1w..cruD6w = um dado, cruPlusw = '+', cruORw = 'OR') + texto."""
+    out = []
+    for td in t.select("td"):
+        nm = td.select_one(".impact18")
+        wrap = td.select_one(".cruWEwrapAll")
+        if not nm or not wrap:
+            continue
+        req = []
+        for d in wrap.select(".cruWEwrap > div"):
+            cl = " ".join(classes(d))
+            m = re.search(r"cruD(\d)w", cl)
+            if m:
+                req.append(f"<span class='die'>{m.group(1)}</span>")
+            elif "cruPlusw" in cl:
+                req.append("<span class='dplus'>+</span>")
+            elif "cruORw" in cl:
+                req.append("<span class='dor'>or</span>")
+        name = htmllib.escape(nm.get_text(" ", strip=True), quote=False)
+        nm.decompose()
+        wrap.decompose()
+        body = clean("".join(conv(ch) for ch in td.children))
+        body = re.sub(r"^<p>(.*)</p>$", r"\1", body.strip(), flags=re.S)
+        out.append(f"<div class='drow'><div class='dl'><div class='dn'>{name}</div>{body}</div>"
+                   f"<span class='dreq'>{''.join(req)}</span></div>")
+    return "".join(out)
 
 
 def weapon_table(t: Tag) -> str:
@@ -302,6 +333,9 @@ def walk(node):
             yield ("content", node)
         return
     if node.name == "a" and not node.get_text(strip=True):
+        return
+    if node.name == "table" and node.select_one(".cruWEwrapAll"):   # Blessings of Khorne: tabela inteira
+        yield ("content", node)
         return
     # qualquer caixa com titulo dentro e aberta (ex.: Corner16_in do Freeblades), senao o titulo some
     # e o texto gruda na regra anterior
