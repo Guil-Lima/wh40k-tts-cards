@@ -713,12 +713,54 @@ def slug(name: str) -> str:
     return re.sub(r"[^a-z0-9]+", "_", s).strip("_")
 
 
+# Regras que o Wahapedia lista no Army Rules geral mas sao de um capitulo especifico
+CHAPTER_RULES = {
+    "Heirs of Sigismund": "Black Templars", "Veteran Recruits": "Deathwatch",
+    "The Ravenwing": "Dark Angels", "The Deathwing": "Dark Angels",
+    "Curse of the Wulfen": "Space Wolves",
+}
+
+
+def group_subrules(rules: list[dict]) -> list[dict]:
+    """'X DOCTRINE' logo apos 'Combat Doctrines' viram caixas internas; o 'Unless otherwise stated'
+    grudado na ultima doutrina volta para o final da regra mae."""
+    out = []
+    for r in rules:
+        if out and re.fullmatch(r"[A-Z ]+ DOCTRINE", r["name"]) and out[-1]["name"] == "Combat Doctrines":
+            out[-1].setdefault("subs", []).append(r)
+            continue
+        out.append(r)
+    for r in out:
+        subs = r.pop("subs", None)
+        if not subs:
+            continue
+        tail = ""
+        last = subs[-1]
+        m = re.search(r"(?:<br>)?\s*(Unless otherwise stated.*)$", last["html"], re.S)
+        if m:
+            last["html"], tail = last["html"][:m.start()].strip(), m.group(1)
+        boxes = "".join(f"<div class='subrule'><div class='sn'>{x['name']}</div>{x['html']}</div>" for x in subs)
+        r["html"] = f"{r['html']}{boxes}{f'<div>{tail}</div>' if tail else ''}"
+        r["wide"] = True
+    return out
+
+
 def load_faction(folder: str, cfg: tuple, cache: Path, refetch: bool = False, html_file: Path | None = None) -> dict:
     waha_slug, display, _color = cfg
     text = html_file.read_text("utf-8") if html_file else fetch(WAHA + waha_slug + "/", cache, refetch)
     data = parse_faction_page(text)
     data["name"] = display
+    data["army_rules"] = group_subrules(data["army_rules"])
     subs = data.pop("subfactions", [])
+    moved = {}
+    for r in data["army_rules"]:
+        if r["name"] in CHAPTER_RULES:
+            moved.setdefault(CHAPTER_RULES[r["name"]], []).append(r)
+    if moved:
+        data["army_rules"] = [r for r in data["army_rules"] if r["name"] not in CHAPTER_RULES]
+        for sf in subs:
+            sf["army_rules"] = sf["army_rules"] + moved.pop(sf["name"], [])
+        subs += [{"name": k, "army_rules": v} for k, v in moved.items()]
     if subs:
         data["army_cards"] = [{"slug": "army_rules"}]
         for sf in subs:

@@ -223,6 +223,8 @@ p + p { margin-top: 0.75em; }
 
 .note { margin-top: 12px; background: #1e232b; border-left: 3px solid #c9a227; padding: 9px 12px; }
 .note .nt { color: #e2b24f; font-weight: 500; text-transform: uppercase; font-size: 13px; margin-bottom: 3px; }
+.subrule { margin: 8px 0; background: #161a22; border-left: 3px solid #c9a227; padding: 6px 12px; }
+.subrule .sn { color: #e3b25a; font-weight: 700; text-transform: uppercase; font-size: 15px; margin-bottom: 2px; }
 .army .rbox ul { list-style: none; margin-left: 4px; }
 .army .rbox li::before { content: '\25C6'; color: #c9a227; font-size: 0.65em; margin-right: 8px; vertical-align: 2px; }
 .wt { border-collapse: collapse; width: 100%; margin-top: 6px; font-size: 13px; }
