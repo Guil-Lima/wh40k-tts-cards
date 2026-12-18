@@ -1400,9 +1400,9 @@
   "umbral_evasion"
  ],
  "space_marines/strats/saga_of_the_beastslayer": [
-  "unbridled_feroicity",
   "co_ordinated_strike",
-  "impetuosity"
+  "impetuosity",
+  "unbridled_ferocity"
  ],
  "space_marines/strats/saga_of_the_great_wolf": [
   "battle_instincts",
